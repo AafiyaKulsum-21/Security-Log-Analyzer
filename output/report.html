@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Security report 2026-12-05 to 2026-12-11</title>
+<style>
+body { font-family: Arial, Helvetica, sans-serif; margin: 24px; color: #222; }
+h1 { font-size: 22px; margin-bottom: 4px; }
+h2 { font-size: 17px; margin-top: 26px; border-bottom: 1px solid #ccc; padding-bottom: 4px; }
+table { border-collapse: collapse; width: 100%; margin-top: 8px; font-size: 13px; }
+th, td { border: 1px solid #ccc; padding: 5px 7px; text-align: left; vertical-align: top; }
+th { background: #f0f0f0; }
+.summary { background: #f7f9fb; border: 1px solid #ccd6e0; padding: 12px 16px; margin: 16px 0; }
+.sev { font-weight: bold; }
+.critical { color: #a0001c; }
+.high { color: #b4460a; }
+.medium { color: #7a6100; }
+.low { color: #1f6b2b; }
+code { background: #f4f4f4; padding: 1px 3px; }
+.small { color: #555; font-size: 12px; }
+</style>
+</head>
+<body>
+<h1>Security Log Analyzer &amp; Suspicious Activity Detector</h1>
+<p class="small">Weekly report for 2026-12-05 to 2026-12-11. Generated 2026-12-12 23:51:53.</p>
+<div class="summary"><strong>Summary</strong><p>In this weekly period, 2,526 security events were analyzed. 17 alerts were raised, including 8 Critical and 6 High. The most active suspicious source was 203.0.113.45 with 3 alerts. All detections are rule based, so an analyst must check each alert.</p><p>2526 events, 17 alerts: 8 Critical, 6 High, 2 Medium, 1 Low.</p></div>
+<h2>Files analyzed</h2><table><tr><th>Source</th><th>File</th><th>Events</th><th>Unparsed lines</th></tr>
+<tr><td>ssh</td><td>sample_logs\auth.log</td><td>273</td><td>0</td></tr>
+<tr><td>web</td><td>sample_logs\access.log</td><td>2185</td><td>0</td></tr>
+<tr><td>windows</td><td>sample_logs\windows_security.csv</td><td>68</td><td>0</td></tr>
+</table>
+<h2>Activity</h2><table><tr><th>Date</th><th>Events</th><th>Alerts</th></tr>
+<tr><td>2026-12-05</td><td>523</td><td>3</td></tr>
+<tr><td>2026-12-06</td><td>293</td><td>3</td></tr>
+<tr><td>2026-12-07</td><td>373</td><td>2</td></tr>
+<tr><td>2026-12-08</td><td>375</td><td>3</td></tr>
+<tr><td>2026-12-09</td><td>355</td><td>3</td></tr>
+<tr><td>2026-12-10</td><td>320</td><td>3</td></tr>
+<tr><td>2026-12-11</td><td>287</td><td>0</td></tr>
+</table>
+<h2>Alerts</h2><table><tr><th>ID</th><th>Time</th><th>Source IP</th><th>User</th><th>Type</th><th>Severity</th></tr>
+<tr><td>ALR-20261205-001</td><td>2026-12-05 14:02</td><td>203.0.113.45</td><td>root</td><td>brute_force_ssh</td><td><span class="sev critical">Critical</span></td></tr>
+<tr><td>ALR-20261205-002</td><td>2026-12-05 14:20</td><td>203.0.113.45</td><td>-</td><td>web_scanning</td><td><span class="sev critical">Critical</span></td></tr>
+<tr><td>ALR-20261206-002</td><td>2026-12-06 11:05</td><td>192.0.2.201</td><td>Administrator</td><td>brute_force_windows</td><td><span class="sev critical">Critical</span></td></tr>
+<tr><td>ALR-20261208-001</td><td>2026-12-08 09:30</td><td>198.51.100.90</td><td>rahul</td><td>brute_force_ssh</td><td><span class="sev critical">Critical</span></td></tr>
+<tr><td>ALR-20261208-002</td><td>2026-12-08 09:30</td><td>198.51.100.90</td><td>rahul</td><td>possible_account_compromise</td><td><span class="sev critical">Critical</span></td></tr>
+<tr><td>ALR-20261208-003</td><td>2026-12-08 13:40</td><td>192.0.2.14</td><td>-</td><td>web_login_bruteforce</td><td><span class="sev critical">Critical</span></td></tr>
+<tr><td>ALR-20261209-003</td><td>2026-12-09 15:55</td><td>198.51.100.88</td><td>-</td><td>web_attack_pattern</td><td><span class="sev critical">Critical</span></td></tr>
+<tr><td>ALR-20261210-001</td><td>2026-12-10 02:15</td><td>10.0.0.5</td><td>Administrator</td><td>audit_log_cleared</td><td><span class="sev critical">Critical</span></td></tr>
+<tr><td>ALR-20261205-003</td><td>2026-12-05 14:20</td><td>203.0.113.45</td><td>-</td><td>suspicious_user_agent</td><td><span class="sev high">High</span></td></tr>
+<tr><td>ALR-20261207-001</td><td>2026-12-07 10:05</td><td>10.0.0.22</td><td>backup_svc</td><td>privilege_change</td><td><span class="sev high">High</span></td></tr>
+<tr><td>ALR-20261207-002</td><td>2026-12-07 22:40</td><td>198.51.100.23</td><td>admin</td><td>invalid_user_probing</td><td><span class="sev high">High</span></td></tr>
+<tr><td>ALR-20261209-001</td><td>2026-12-09 03:04</td><td>192.0.2.55</td><td>kavya</td><td>off_hours_login</td><td><span class="sev high">High</span></td></tr>
+<tr><td>ALR-20261209-002</td><td>2026-12-09 15:55</td><td>198.51.100.88</td><td>-</td><td>suspicious_user_agent</td><td><span class="sev high">High</span></td></tr>
+<tr><td>ALR-20261210-002</td><td>2026-12-10 11:20</td><td>192.168.1.23</td><td>santosh</td><td>privilege_change</td><td><span class="sev high">High</span></td></tr>
+<tr><td>ALR-20261206-001</td><td>2026-12-06 10:15</td><td>203.0.113.77</td><td>-</td><td>password_spraying</td><td><span class="sev medium">Medium</span></td></tr>
+<tr><td>ALR-20261206-003</td><td>2026-12-06 16:10</td><td>198.51.100.66</td><td>-</td><td>suspicious_user_agent</td><td><span class="sev medium">Medium</span></td></tr>
+<tr><td>ALR-20261210-003</td><td>2026-12-10 17:30</td><td>203.0.113.99</td><td>-</td><td>server_error_spike</td><td><span class="sev low">Low</span></td></tr>
+</table>
+<h2>Most serious incidents</h2>
+<h3>ALR-20261205-001 - brute_force_ssh - 203.0.113.45 (<span class="sev critical">Critical</span>)</h3>
+<p>46 failed SSH logins from 203.0.113.45 in under 5 minutes (threshold 10).</p>
+<p class="small">Severity: base High, raised to Critical because the volume was at least three times the threshold; the targeted account was a privileged one (root); the same IP caused alerts from two or more different rules.</p>
+<p><strong>Evidence</strong></p><pre>Dec  5 14:02:00 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 43941 ssh2
+Dec  5 14:02:05 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 58037 ssh2
+Dec  5 14:04:05 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 58444 ssh2
+Dec  5 14:05:59 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 53894 ssh2
+Dec  5 14:06:04 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 46625 ssh2</pre>
+<ul>
+<li>[Immediate] Block the source IP at the firewall.</li>
+<li>[Immediate] Check if any login from this IP succeeded. If it did, treat the account as compromised.</li>
+<li>[Short term] Install and configure fail2ban to ban repeated SSH failures automatically.</li>
+<li>[Short term] Turn off password login and allow SSH keys only.</li>
+<li>[Short term] Disable direct root login (PermitRootLogin no) and limit SSH to known IP ranges.</li>
+<li>[Long term] Add multi-factor authentication to remote access.</li>
+</ul>
+<h3>ALR-20261205-002 - web_scanning - 203.0.113.45 (<span class="sev critical">Critical</span>)</h3>
+<p>160 error responses (404 or 403) from 203.0.113.45 in under 3 minutes (threshold 40). 160 different paths requested by 203.0.113.45 in under 3 minutes (threshold 60).</p>
+<p class="small">Severity: base Medium, raised to Critical because the volume was at least three times the threshold; the same IP caused alerts from two or more different rules.</p>
+<p><strong>Evidence</strong></p><pre>203.0.113.45 - - [05/Dec/2026:14:20:05 +0000] &quot;GET /admin HTTP/1.1&quot; 403 387 &quot;-&quot; &quot;Mozilla/5.0 (compatible; Nmap Scripting Engine)&quot;
+203.0.113.45 - - [05/Dec/2026:14:20:05 +0000] &quot;GET /admin/login HTTP/1.1&quot; 404 826 &quot;-&quot; &quot;Mozilla/5.0 (compatible; Nmap Scripting Engine)&quot;
+203.0.113.45 - - [05/Dec/2026:14:21:00 +0000] &quot;GET /backup/db_041.sql HTTP/1.1&quot; 404 766 &quot;-&quot; &quot;Mozilla/5.0 (compatible; Nmap Scripting Engine)&quot;
+203.0.113.45 - - [05/Dec/2026:14:21:53 +0000] &quot;GET /backup/db_119.sql HTTP/1.1&quot; 404 565 &quot;-&quot; &quot;Mozilla/5.0 (compatible; Nmap Scripting Engine)&quot;
+203.0.113.45 - - [05/Dec/2026:14:21:54 +0000] &quot;GET /backup/db_120.sql HTTP/1.1&quot; 404 470 &quot;-&quot; &quot;Mozilla/5.0 (compatible; Nmap Scripting Engine)&quot;</pre>
+<ul>
+<li>[Immediate] Rate limit or block the source IP at the web server or web application firewall.</li>
+<li>[Short term] Remove exposed admin, backup and config paths from the web root.</li>
+<li>[Short term] Search the server for files that should not be public, such as .env, .git and backups.</li>
+<li>[Long term] Put the site behind a web application firewall and watch 404 spikes.</li>
+</ul>
+<h3>ALR-20261205-003 - suspicious_user_agent - 203.0.113.45 (<span class="sev high">High</span>)</h3>
+<p>160 requests from 203.0.113.45 used a scanning or attack tool in the user agent: Mozilla/5.0 (compatible; Nmap Scripting Engine)</p>
+<p class="small">Severity: base Medium, raised to High because the same IP caused alerts from two or more different rules.</p>
+<p><strong>Evidence</strong></p><pre>203.0.113.45 - - [05/Dec/2026:14:20:05 +0000] &quot;GET /admin HTTP/1.1&quot; 403 387 &quot;-&quot; &quot;Mozilla/5.0 (compatible; Nmap Scripting Engine)&quot;
+203.0.113.45 - - [05/Dec/2026:14:20:05 +0000] &quot;GET /admin/login HTTP/1.1&quot; 404 826 &quot;-&quot; &quot;Mozilla/5.0 (compatible; Nmap Scripting Engine)&quot;
+203.0.113.45 - - [05/Dec/2026:14:21:00 +0000] &quot;GET /backup/db_041.sql HTTP/1.1&quot; 404 766 &quot;-&quot; &quot;Mozilla/5.0 (compatible; Nmap Scripting Engine)&quot;
+203.0.113.45 - - [05/Dec/2026:14:21:53 +0000] &quot;GET /backup/db_119.sql HTTP/1.1&quot; 404 565 &quot;-&quot; &quot;Mozilla/5.0 (compatible; Nmap Scripting Engine)&quot;
+203.0.113.45 - - [05/Dec/2026:14:21:54 +0000] &quot;GET /backup/db_120.sql HTTP/1.1&quot; 404 470 &quot;-&quot; &quot;Mozilla/5.0 (compatible; Nmap Scripting Engine)&quot;</pre>
+<ul>
+<li>[Immediate] Block the source IP and check which pages the scanner reached.</li>
+<li>[Short term] Block the user agents of known scanning tools at the web server.</li>
+<li>[Long term] Add bot filtering and rate limiting at the edge.</li>
+</ul>
+<h3>ALR-20261206-002 - brute_force_windows - 192.0.2.201 (<span class="sev critical">Critical</span>)</h3>
+<p>14 failed Windows logons from 192.0.2.201 in under 5 minutes (threshold 10).</p>
+<p class="small">Severity: base High, raised to Critical because the targeted account was a privileged one (Administrator); a success followed the failures.</p>
+<p><strong>Evidence</strong></p><pre>2026-12-06 11:05:00,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.
+2026-12-06 11:05:14,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.
+2026-12-06 11:06:38,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.
+2026-12-06 11:07:48,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.
+2026-12-06 11:08:02,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.</pre>
+<ul>
+<li>[Immediate] Block the source IP and check whether the account logged on.</li>
+<li>[Immediate] If a logon succeeded, reset the account password at once.</li>
+<li>[Short term] Turn on the account lockout policy and strong password rules.</li>
+<li>[Short term] Disable or rename the built-in Administrator account.</li>
+<li>[Long term] Add multi-factor authentication for remote desktop and network logons.</li>
+</ul>
+<h3>ALR-20261207-001 - privilege_change - 10.0.0.22 (<span class="sev high">High</span>)</h3>
+<p>Privilege change involving backup_svc: event 4720: A user account was created.; event 4732: A member was added to a security-enabled local group. Group: Administrators.</p>
+<p class="small">Severity: base High, no modifier applied.</p>
+<p><strong>Evidence</strong></p><pre>2026-12-07 10:05:00,4720,WIN-DC01,backup_svc,10.0.0.22,2,A user account was created.
+2026-12-07 10:07:00,4732,WIN-DC01,backup_svc,10.0.0.22,2,A member was added to a security-enabled local group. Group: Administrators.</pre>
+<ul>
+<li>[Immediate] Confirm the change was approved by the owner of the system.</li>
+<li>[Immediate] If it was not approved, remove the new account or group membership at once.</li>
+<li>[Short term] Review /etc/sudoers and the local admin groups every week.</li>
+<li>[Short term] Apply least privilege: give each person only the rights the job needs.</li>
+<li>[Long term] Log every privilege change to a central server and link it to a change ticket.</li>
+</ul>
+<h3>ALR-20261207-002 - invalid_user_probing - 198.51.100.23 (<span class="sev high">High</span>)</h3>
+<p>9 SSH logins for user names that do not exist from 198.51.100.23 (threshold 6 in 10 minutes).</p>
+<p class="small">Severity: base Low, raised to High because the targeted account was a privileged one (admin); the activity happened outside working hours.</p>
+<p><strong>Evidence</strong></p><pre>Dec  7 22:40:12 srv-app01 sshd[31300]: Failed password for invalid user admin from 198.51.100.23 port 42453 ssh2
+Dec  7 22:41:07 srv-app01 sshd[31300]: Failed password for invalid user test from 198.51.100.23 port 48235 ssh2
+Dec  7 22:43:52 srv-app01 sshd[31300]: Failed password for invalid user postgres from 198.51.100.23 port 46840 ssh2
+Dec  7 22:46:37 srv-app01 sshd[31300]: Failed password for invalid user admin from 198.51.100.23 port 42189 ssh2
+Dec  7 22:47:32 srv-app01 sshd[31300]: Failed password for invalid user ubuntu from 198.51.100.23 port 41940 ssh2</pre>
+<ul>
+<li>[Immediate] Confirm the account names that were tried really do not exist.</li>
+<li>[Short term] Turn off password login for accounts that are not needed from outside.</li>
+<li>[Long term] Reach SSH only through a VPN or an allow-list of addresses.</li>
+</ul>
+<h3>ALR-20261208-001 - brute_force_ssh - 198.51.100.90 (<span class="sev critical">Critical</span>)</h3>
+<p>20 failed SSH logins from 198.51.100.90 in under 5 minutes (threshold 10).</p>
+<p class="small">Severity: base High, raised to Critical because the same IP caused alerts from two or more different rules.</p>
+<p><strong>Evidence</strong></p><pre>Dec  8 09:30:00 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 53447 ssh2
+Dec  8 09:30:09 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 44597 ssh2
+Dec  8 09:31:30 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 59379 ssh2
+Dec  8 09:32:42 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 53154 ssh2
+Dec  8 09:32:51 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 44045 ssh2</pre>
+<ul>
+<li>[Immediate] Block the source IP at the firewall.</li>
+<li>[Immediate] Check if any login from this IP succeeded. If it did, treat the account as compromised.</li>
+<li>[Short term] Install and configure fail2ban to ban repeated SSH failures automatically.</li>
+<li>[Short term] Turn off password login and allow SSH keys only.</li>
+<li>[Short term] Disable direct root login (PermitRootLogin no) and limit SSH to known IP ranges.</li>
+<li>[Long term] Add multi-factor authentication to remote access.</li>
+</ul>
+<h3>ALR-20261208-002 - possible_account_compromise - 198.51.100.90 (<span class="sev critical">Critical</span>)</h3>
+<p>20 failed logins from 198.51.100.90, then a successful login for rahul at 09:34.</p>
+<p class="small">Severity: base Critical, already at the top level. Modifiers seen: the volume was at least three times the threshold; the same IP caused alerts from two or more different rules; a success followed the failures.</p>
+<p><strong>Evidence</strong></p><pre>Dec  8 09:30:00 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 53447 ssh2
+Dec  8 09:30:09 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 44597 ssh2
+Dec  8 09:31:30 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 59379 ssh2
+Dec  8 09:32:51 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 44045 ssh2
+Dec  8 09:34:00 srv-app01 sshd[31400]: Accepted password for rahul from 198.51.100.90 port 59199 ssh2</pre>
+<ul>
+<li>[Immediate] Treat the account as compromised and reset its password now.</li>
+<li>[Immediate] End the active sessions of that user.</li>
+<li>[Immediate] Review every command run after the login, including sudo commands.</li>
+<li>[Short term] Look for new accounts, changed SSH keys, changed sudoers and new cron jobs.</li>
+<li>[Short term] Check the other systems that this account can reach.</li>
+<li>[Long term] Add multi-factor authentication and send session logs to a central server.</li>
+</ul>
+<h3>ALR-20261208-003 - web_login_bruteforce - 192.0.2.14 (<span class="sev critical">Critical</span>)</h3>
+<p>32 failed POST logins to /login or /wp-login.php or /admin/login from 192.0.2.14 in under 5 minutes (threshold 15). A successful login followed, so treat the account as compromised.</p>
+<p class="small">Severity: base High, raised to Critical because a success followed the failures.</p>
+<p><strong>Evidence</strong></p><pre>192.0.2.14 - - [08/Dec/2026:13:40:00 +0000] &quot;POST /login HTTP/1.1&quot; 403 648 &quot;-&quot; &quot;python-requests/2.31.0&quot;
+192.0.2.14 - - [08/Dec/2026:13:40:05 +0000] &quot;POST /login HTTP/1.1&quot; 401 579 &quot;-&quot; &quot;python-requests/2.31.0&quot;
+192.0.2.14 - - [08/Dec/2026:13:41:20 +0000] &quot;POST /login HTTP/1.1&quot; 403 558 &quot;-&quot; &quot;python-requests/2.31.0&quot;
+192.0.2.14 - - [08/Dec/2026:13:42:30 +0000] &quot;POST /login HTTP/1.1&quot; 401 438 &quot;-&quot; &quot;python-requests/2.31.0&quot;
+192.0.2.14 - - [08/Dec/2026:13:42:35 +0000] &quot;POST /login HTTP/1.1&quot; 401 501 &quot;-&quot; &quot;python-requests/2.31.0&quot;</pre>
+<ul>
+<li>[Immediate] Block the source IP and lock the targeted accounts for a short time.</li>
+<li>[Immediate] If a login succeeded, treat the account as compromised and reset the password.</li>
+<li>[Short term] Add rate limiting, a CAPTCHA and account lockout to the login page.</li>
+<li>[Long term] Add multi-factor authentication to the web login.</li>
+</ul>
+<h3>ALR-20261209-001 - off_hours_login - 192.0.2.55 (<span class="sev high">High</span>)</h3>
+<p>Successful login for kavya at 2026-12-09 03:04 from 192.0.2.55, outside working hours 07:00-21:00, from an IP never used before.</p>
+<p class="small">Severity: base Medium, raised to High because the activity happened outside working hours.</p>
+<p><strong>Evidence</strong></p><pre>Dec  9 03:04:12 srv-app01 sshd[31500]: Accepted password for kavya from 192.0.2.55 port 50730 ssh2</pre>
+<ul>
+<li>[Immediate] Call the user and ask whether the login was theirs.</li>
+<li>[Immediate] If it was not the user, reset the password and end the session.</li>
+<li>[Short term] Limit out-of-hours logins for sensitive accounts, or require a VPN.</li>
+<li>[Long term] Watch for unusual login times automatically, as this tool does.</li>
+</ul>
+<h3>ALR-20261209-003 - web_attack_pattern - 198.51.100.88 (<span class="sev critical">Critical</span>)</h3>
+<p>6 requests from 198.51.100.88 contained attack patterns: ../, &lt;script, cmd.exe, union select</p>
+<p class="small">Severity: base High, raised to Critical because the same IP caused alerts from two or more different rules.</p>
+<p><strong>Evidence</strong></p><pre>198.51.100.88 - - [09/Dec/2026:15:55:00 +0000] &quot;GET /../../../../etc/passwd HTTP/1.1&quot; 400 682 &quot;-&quot; &quot;Mozilla/5.0 (compatible; Nikto/2.5.0)&quot;
+198.51.100.88 - - [09/Dec/2026:15:55:20 +0000] &quot;GET /download?file=../../windows/win.ini HTTP/1.1&quot; 200 670 &quot;-&quot; &quot;Mozilla/5.0 (compatible; Nikto/2.5.0)&quot;
+198.51.100.88 - - [09/Dec/2026:15:56:00 +0000] &quot;GET /search?q=%3Cscript%3Ealert(1)%3C/script%3E HTTP/1.1&quot; 200 1378 &quot;-&quot; &quot;Mozilla/5.0 (compatible; Nikto/2.5.0)&quot;
+198.51.100.88 - - [09/Dec/2026:15:56:20 +0000] &quot;GET /search?q=cmd.exe HTTP/1.1&quot; 400 897 &quot;-&quot; &quot;Mozilla/5.0 (compatible; Nikto/2.5.0)&quot;
+198.51.100.88 - - [09/Dec/2026:15:56:40 +0000] &quot;GET /admin/exec?cmd=cmd.exe%20/c%20dir HTTP/1.1&quot; 200 1693 &quot;-&quot; &quot;Mozilla/5.0 (compatible; Nikto/2.5.0)&quot;</pre>
+<ul>
+<li>[Immediate] Block the source IP and check whether any of the requests worked.</li>
+<li>[Short term] Validate and sanitize all input on the server side, never in the browser only.</li>
+<li>[Short term] Use parameterized queries instead of building SQL strings.</li>
+<li>[Short term] Keep the web framework and its plugins patched.</li>
+<li>[Long term] Add a web application firewall and a code review checklist for input handling.</li>
+</ul>
+<h3>ALR-20261209-002 - suspicious_user_agent - 198.51.100.88 (<span class="sev high">High</span>)</h3>
+<p>6 requests from 198.51.100.88 used a scanning or attack tool in the user agent: Mozilla/5.0 (compatible; Nikto/2.5.0)</p>
+<p class="small">Severity: base Medium, raised to High because the same IP caused alerts from two or more different rules.</p>
+<p><strong>Evidence</strong></p><pre>198.51.100.88 - - [09/Dec/2026:15:55:00 +0000] &quot;GET /../../../../etc/passwd HTTP/1.1&quot; 400 682 &quot;-&quot; &quot;Mozilla/5.0 (compatible; Nikto/2.5.0)&quot;
+198.51.100.88 - - [09/Dec/2026:15:55:20 +0000] &quot;GET /download?file=../../windows/win.ini HTTP/1.1&quot; 200 670 &quot;-&quot; &quot;Mozilla/5.0 (compatible; Nikto/2.5.0)&quot;
+198.51.100.88 - - [09/Dec/2026:15:56:00 +0000] &quot;GET /search?q=%3Cscript%3Ealert(1)%3C/script%3E HTTP/1.1&quot; 200 1378 &quot;-&quot; &quot;Mozilla/5.0 (compatible; Nikto/2.5.0)&quot;
+198.51.100.88 - - [09/Dec/2026:15:56:20 +0000] &quot;GET /search?q=cmd.exe HTTP/1.1&quot; 400 897 &quot;-&quot; &quot;Mozilla/5.0 (compatible; Nikto/2.5.0)&quot;
+198.51.100.88 - - [09/Dec/2026:15:56:40 +0000] &quot;GET /admin/exec?cmd=cmd.exe%20/c%20dir HTTP/1.1&quot; 200 1693 &quot;-&quot; &quot;Mozilla/5.0 (compatible; Nikto/2.5.0)&quot;</pre>
+<ul>
+<li>[Immediate] Block the source IP and check which pages the scanner reached.</li>
+<li>[Short term] Block the user agents of known scanning tools at the web server.</li>
+<li>[Long term] Add bot filtering and rate limiting at the edge.</li>
+</ul>
+<h3>ALR-20261210-001 - audit_log_cleared - 10.0.0.5 (<span class="sev critical">Critical</span>)</h3>
+<p>The Windows security audit log was cleared on 2026-12-10 at 02:15. This is a common way to hide an attack.</p>
+<p class="small">Severity: base Critical, already at the top level. Modifiers seen: the targeted account was a privileged one (Administrator); the activity happened outside working hours.</p>
+<p><strong>Evidence</strong></p><pre>2026-12-10 02:15:30,1102,WIN-DC01,Administrator,10.0.0.5,2,The audit log was cleared.</pre>
+<ul>
+<li>[Immediate] Treat this as a high priority incident and preserve all remaining evidence.</li>
+<li>[Immediate] Find out who had the right to clear the log and ask them why.</li>
+<li>[Short term] Send logs to a separate central server so local erasing does not remove them.</li>
+<li>[Short term] Review the changes made on the machine around that time.</li>
+<li>[Long term] Restrict the right to manage the security log to a small group of people.</li>
+</ul>
+<h3>ALR-20261210-002 - privilege_change - 192.168.1.23 (<span class="sev high">High</span>)</h3>
+<p>Privilege change involving santosh: /usr/sbin/useradd backup_svc; new user backup_svc; /usr/sbin/visudo</p>
+<p class="small">Severity: base High, no modifier applied.</p>
+<p><strong>Evidence</strong></p><pre>Dec 10 11:20:40 srv-app01 sudo[31601]:    santosh : TTY=pts/0 ; PWD=/home/santosh ; USER=root ; COMMAND=/usr/sbin/useradd backup_svc
+Dec 10 11:21:00 srv-app01 sshd[31601]: useradd[5521]: new user: name=backup_svc, UID=1004, GID=1004, home=/home/backup_svc, shell=/bin/bash
+Dec 10 11:23:40 srv-app01 sudo[31602]:    santosh : TTY=pts/0 ; PWD=/home/santosh ; USER=root ; COMMAND=/usr/sbin/visudo</pre>
+<ul>
+<li>[Immediate] Confirm the change was approved by the owner of the system.</li>
+<li>[Immediate] If it was not approved, remove the new account or group membership at once.</li>
+<li>[Short term] Review /etc/sudoers and the local admin groups every week.</li>
+<li>[Short term] Apply least privilege: give each person only the rights the job needs.</li>
+<li>[Long term] Log every privilege change to a central server and link it to a change ticket.</li>
+</ul>
+<h2>Recommended actions</h2>
+<h3>Immediate</h3><ul>
+<li>Block the source IP at the firewall.</li>
+<li>Check if any login from this IP succeeded. If it did, treat the account as compromised.</li>
+<li>Rate limit or block the source IP at the web server or web application firewall.</li>
+<li>Block the source IP and check whether the account logged on.</li>
+<li>If a logon succeeded, reset the account password at once.</li>
+<li>Treat the account as compromised and reset its password now.</li>
+<li>End the active sessions of that user.</li>
+<li>Review every command run after the login, including sudo commands.</li>
+<li>Block the source IP and lock the targeted accounts for a short time.</li>
+<li>If a login succeeded, treat the account as compromised and reset the password.</li>
+<li>Block the source IP and check whether any of the requests worked.</li>
+<li>Treat this as a high priority incident and preserve all remaining evidence.</li>
+<li>Find out who had the right to clear the log and ask them why.</li>
+<li>Block the source IP and check which pages the scanner reached.</li>
+<li>Confirm the change was approved by the owner of the system.</li>
+<li>If it was not approved, remove the new account or group membership at once.</li>
+<li>Confirm the account names that were tried really do not exist.</li>
+<li>Call the user and ask whether the login was theirs.</li>
+<li>If it was not the user, reset the password and end the session.</li>
+<li>Block the source IP and watch for a successful login for any of the tried accounts.</li>
+<li>Reset the password of any account that logged in from this IP.</li>
+<li>Read the web server and application error logs to find the cause.</li>
+</ul>
+<h3>Short term</h3><ul>
+<li>Install and configure fail2ban to ban repeated SSH failures automatically.</li>
+<li>Turn off password login and allow SSH keys only.</li>
+<li>Disable direct root login (PermitRootLogin no) and limit SSH to known IP ranges.</li>
+<li>Remove exposed admin, backup and config paths from the web root.</li>
+<li>Search the server for files that should not be public, such as .env, .git and backups.</li>
+<li>Turn on the account lockout policy and strong password rules.</li>
+<li>Disable or rename the built-in Administrator account.</li>
+<li>Look for new accounts, changed SSH keys, changed sudoers and new cron jobs.</li>
+<li>Check the other systems that this account can reach.</li>
+<li>Add rate limiting, a CAPTCHA and account lockout to the login page.</li>
+<li>Validate and sanitize all input on the server side, never in the browser only.</li>
+<li>Use parameterized queries instead of building SQL strings.</li>
+<li>Keep the web framework and its plugins patched.</li>
+<li>Send logs to a separate central server so local erasing does not remove them.</li>
+<li>Review the changes made on the machine around that time.</li>
+<li>Block the user agents of known scanning tools at the web server.</li>
+<li>Review /etc/sudoers and the local admin groups every week.</li>
+<li>Apply least privilege: give each person only the rights the job needs.</li>
+<li>Turn off password login for accounts that are not needed from outside.</li>
+<li>Limit out-of-hours logins for sensitive accounts, or require a VPN.</li>
+<li>Enforce a strong password policy with a lockout after repeated failures.</li>
+<li>Remove or rename default account names such as admin, test and oracle.</li>
+<li>Fix the input that breaks the page and add input validation.</li>
+</ul>
+<h3>Long term</h3><ul>
+<li>Add multi-factor authentication to remote access.</li>
+<li>Put the site behind a web application firewall and watch 404 spikes.</li>
+<li>Add multi-factor authentication for remote desktop and network logons.</li>
+<li>Add multi-factor authentication and send session logs to a central server.</li>
+<li>Add multi-factor authentication to the web login.</li>
+<li>Add a web application firewall and a code review checklist for input handling.</li>
+<li>Restrict the right to manage the security log to a small group of people.</li>
+<li>Add bot filtering and rate limiting at the edge.</li>
+<li>Log every privilege change to a central server and link it to a change ticket.</li>
+<li>Reach SSH only through a VPN or an allow-list of addresses.</li>
+<li>Watch for unusual login times automatically, as this tool does.</li>
+<li>Add multi-factor authentication for all remote logins.</li>
+<li>Add error-rate monitoring so a spike alerts you by itself.</li>
+</ul>
+<h2>Limitations and notes</h2><ul>
+<li>Unparsed lines: 0</li>
+<li>Duplicate alerts merged: 1</li>
+<li>Trusted IPs ignored: none</li>
+<li>This tool reads files only. It never uses the network.</li>
+<li>Detections are rule based, so check each alert before you act.</li>
+</ul>
+</body>
+</html>

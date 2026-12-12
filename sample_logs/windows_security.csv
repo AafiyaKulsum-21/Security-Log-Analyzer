@@ -1,0 +1,69 @@
+TimeCreated,EventID,Computer,Account,SourceIP,LogonType,Message
+2026-12-06 11:05:00,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.
+2026-12-06 11:05:14,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.
+2026-12-06 11:05:28,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.
+2026-12-06 11:05:42,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.
+2026-12-06 11:05:56,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.
+2026-12-06 11:06:10,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.
+2026-12-06 11:06:24,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.
+2026-12-06 11:06:38,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.
+2026-12-06 11:06:52,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.
+2026-12-06 11:07:06,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.
+2026-12-06 11:07:20,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.
+2026-12-06 11:07:34,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.
+2026-12-06 11:07:48,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.
+2026-12-06 11:08:02,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.
+2026-12-06 11:08:50,4624,WIN-DC01,Administrator,192.0.2.201,3,An account was successfully logged on.
+2026-12-07 09:25:36,4624,WIN-DC01,svc_backup,10.0.0.22,3,An account was successfully logged on.
+2026-12-07 09:26:05,4625,WIN-DC01,svc_backup,10.0.0.22,3,An account failed to log on. Bad password.
+2026-12-07 10:05:00,4720,WIN-DC01,backup_svc,10.0.0.22,2,A user account was created.
+2026-12-07 10:07:00,4732,WIN-DC01,backup_svc,10.0.0.22,2,A member was added to a security-enabled local group. Group: Administrators.
+2026-12-07 10:11:41,4624,WIN-DC01,svc_backup,192.168.1.24,3,An account was successfully logged on.
+2026-12-07 11:56:57,4624,WIN-DC01,kavya,192.168.1.31,2,An account was successfully logged on.
+2026-12-07 12:49:09,4624,WIN-DC01,nisha,10.0.0.22,2,An account was successfully logged on.
+2026-12-07 12:49:25,4625,WIN-DC01,nisha,10.0.0.22,2,An account failed to log on. Bad password.
+2026-12-07 12:49:52,4624,WIN-DC01,nisha,10.0.0.22,3,An account was successfully logged on.
+2026-12-07 14:27:09,4624,WIN-DC01,arjun,192.168.1.23,2,An account was successfully logged on.
+2026-12-07 14:27:28,4625,WIN-DC01,arjun,192.168.1.23,2,An account failed to log on. Bad password.
+2026-12-07 14:59:14,4624,WIN-DC01,nisha,192.168.1.23,3,An account was successfully logged on.
+2026-12-07 15:17:14,4624,WIN-DC01,kavya,192.168.1.31,2,An account was successfully logged on.
+2026-12-07 18:54:02,4624,WIN-DC01,meera,192.168.1.23,3,An account was successfully logged on.
+2026-12-08 10:29:01,4624,WIN-DC01,svc_backup,192.168.1.31,3,An account was successfully logged on.
+2026-12-08 10:29:32,4625,WIN-DC01,svc_backup,192.168.1.31,3,An account failed to log on. Bad password.
+2026-12-08 10:31:47,4624,WIN-DC01,meera,192.168.1.24,2,An account was successfully logged on.
+2026-12-08 12:05:51,4624,WIN-DC01,nisha,10.0.0.15,2,An account was successfully logged on.
+2026-12-08 12:24:03,4624,WIN-DC01,vikram,192.168.1.23,3,An account was successfully logged on.
+2026-12-08 14:19:53,4624,WIN-DC01,vikram,192.168.1.23,3,An account was successfully logged on.
+2026-12-08 14:20:17,4625,WIN-DC01,vikram,192.168.1.23,3,An account failed to log on. Bad password.
+2026-12-08 15:37:52,4624,WIN-DC01,vikram,192.168.1.24,2,An account was successfully logged on.
+2026-12-08 15:38:08,4625,WIN-DC01,vikram,192.168.1.24,2,An account failed to log on. Bad password.
+2026-12-09 09:03:38,4624,WIN-DC01,rahul,192.168.1.24,3,An account was successfully logged on.
+2026-12-09 09:17:46,4624,WIN-DC01,meera,10.0.0.15,3,An account was successfully logged on.
+2026-12-09 09:50:01,4624,WIN-DC01,santosh,10.0.0.22,3,An account was successfully logged on.
+2026-12-09 11:23:56,4624,WIN-DC01,rahul,10.0.0.22,2,An account was successfully logged on.
+2026-12-09 12:11:36,4624,WIN-DC01,nisha,192.168.1.23,2,An account was successfully logged on.
+2026-12-09 12:12:14,4625,WIN-DC01,nisha,192.168.1.23,2,An account failed to log on. Bad password.
+2026-12-09 12:19:25,4624,WIN-DC01,rahul,192.168.1.23,3,An account was successfully logged on.
+2026-12-09 15:52:10,4624,WIN-DC01,santosh,192.168.1.31,3,An account was successfully logged on.
+2026-12-10 02:15:30,1102,WIN-DC01,Administrator,10.0.0.5,2,The audit log was cleared.
+2026-12-10 09:19:30,4624,WIN-DC01,svc_backup,192.168.1.24,3,An account was successfully logged on.
+2026-12-10 09:22:57,4624,WIN-DC01,rahul,192.168.1.24,2,An account was successfully logged on.
+2026-12-10 09:23:28,4625,WIN-DC01,rahul,192.168.1.24,2,An account failed to log on. Bad password.
+2026-12-10 09:34:24,4624,WIN-DC01,arjun,192.168.1.24,3,An account was successfully logged on.
+2026-12-10 10:45:25,4624,WIN-DC01,rahul,192.168.1.24,2,An account was successfully logged on.
+2026-12-10 10:45:36,4625,WIN-DC01,rahul,192.168.1.24,2,An account failed to log on. Bad password.
+2026-12-10 11:46:42,4624,WIN-DC01,kavya,192.168.1.24,3,An account was successfully logged on.
+2026-12-10 16:26:54,4624,WIN-DC01,meera,192.168.1.23,3,An account was successfully logged on.
+2026-12-10 17:23:39,4624,WIN-DC01,santosh,192.168.1.24,3,An account was successfully logged on.
+2026-12-10 17:36:56,4624,WIN-DC01,svc_backup,10.0.0.22,3,An account was successfully logged on.
+2026-12-10 17:37:09,4625,WIN-DC01,svc_backup,10.0.0.22,3,An account failed to log on. Bad password.
+2026-12-10 18:12:08,4624,WIN-DC01,meera,10.0.0.15,3,An account was successfully logged on.
+2026-12-10 18:12:21,4625,WIN-DC01,meera,10.0.0.15,3,An account failed to log on. Bad password.
+2026-12-11 10:47:17,4624,WIN-DC01,santosh,10.0.0.22,3,An account was successfully logged on.
+2026-12-11 11:00:09,4624,WIN-DC01,vikram,192.168.1.23,2,An account was successfully logged on.
+2026-12-11 11:06:14,4624,WIN-DC01,vikram,192.168.1.23,3,An account was successfully logged on.
+2026-12-11 13:21:51,4624,WIN-DC01,nisha,192.168.1.31,2,An account was successfully logged on.
+2026-12-11 14:00:36,4624,WIN-DC01,kavya,192.168.1.24,3,An account was successfully logged on.
+2026-12-11 15:28:13,4624,WIN-DC01,nisha,192.168.1.24,3,An account was successfully logged on.
+2026-12-11 17:16:04,4624,WIN-DC01,svc_backup,192.168.1.23,3,An account was successfully logged on.
+2026-12-11 18:47:59,4624,WIN-DC01,vikram,192.168.1.31,2,An account was successfully logged on.

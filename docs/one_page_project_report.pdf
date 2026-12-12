@@ -1,0 +1,88 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 5143 >>
+stream
+BT /F2 12.5 Tf 34.0 793.0 Td (One-Page Project Report) Tj ET
+BT /F2 10.0 Tf 34.0 763.6 Td (Project Title) Tj ET
+BT /F1 8.5 Tf 34.0 752.1 Td (Security Log Analyzer & Suspicious Activity Detector \(Defensive Security track\)) Tj ET
+BT /F2 10.0 Tf 34.0 722.7 Td (Why did you choose this project?) Tj ET
+BT /F1 8.5 Tf 34.0 711.2 Td (A SOC analyst spends most of the day reading logs, so I wanted a tool that reads them and points at the suspicious) Tj ET
+BT /F1 8.5 Tf 34.0 701.0 Td (lines. The project matches my five assessed skills: Python, regex, log analysis, SOC fundamentals and incident) Tj ET
+BT /F1 8.5 Tf 34.0 690.8 Td (detection. It is small enough to finish well and big enough to show real defensive thinking.) Tj ET
+BT /F2 10.0 Tf 34.0 661.4 Td (Technologies / Tools Used) Tj ET
+BT /F1 8.5 Tf 48.0 649.9 Td (- Python 3.14.4 \(works on 3.10 and newer\), standard library only: re, argparse,) Tj ET
+BT /F1 8.5 Tf 34.0 638.4 Td (csv, json, datetime, collections, pathlib, logging, ipaddress, html, random, unittest and urllib.parse.) Tj ET
+BT /F1 8.5 Tf 48.0 626.9 Td (- No third-party package, no cloud service and no API key, so setup is just Python.) Tj ET
+BT /F1 8.5 Tf 48.0 615.5 Td (- A text editor, the Windows terminal, unittest for the tests, start.bat and) Tj ET
+BT /F1 8.5 Tf 34.0 604.0 Td (stop.bat for the report page, and one PowerShell script for an optional Windows log export.) Tj ET
+BT /F2 10.0 Tf 34.0 574.6 Td (How did you complete the project?) Tj ET
+BT /F1 8.5 Tf 34.0 563.1 Td (I worked in seven checked phases.) Tj ET
+BT /F1 8.5 Tf 48.0 551.6 Td (1. A seeded fake log generator wrote three real formats \(SSH auth, web access,) Tj ET
+BT /F1 8.5 Tf 34.0 540.1 Td (Windows CSV\) with 14 planted attacks and an answer key.) Tj ET
+BT /F1 8.5 Tf 48.0 528.7 Td (2. Three regex parsers turned 2,526 lines into one Event shape with 0 unparsed) Tj ET
+BT /F1 8.5 Tf 34.0 517.2 Td (lines, including the missing syslog year and web time zones.) Tj ET
+BT /F1 8.5 Tf 48.0 505.7 Td (3. Twelve rules use a sliding time window, and every threshold comes from config.json.) Tj ET
+BT /F1 8.5 Tf 48.0 494.2 Td (4. Severity starts at a base level, five modifiers can raise it, never above) Tj ET
+BT /F1 8.5 Tf 34.0 482.8 Td (Critical, and every alert carries the reason.) Tj ET
+BT /F1 8.5 Tf 48.0 471.3 Td (5. Alerts get IDs and duplicates merge; the tool writes CSV, JSON, a nine-section) Tj ET
+BT /F1 8.5 Tf 34.0 459.8 Td (text report and one self-contained HTML page, in daily or weekly mode.) Tj ET
+BT /F1 8.5 Tf 48.0 448.3 Td (6. main.py runs it all with python main.py --demo, with friendly errors and exit codes.) Tj ET
+BT /F1 8.5 Tf 48.0 436.9 Td (7. 88 unit tests, a clean-log false positive check, README and docs.) Tj ET
+BT /F2 10.0 Tf 34.0 407.4 Td (What did you learn?) Tj ET
+BT /F1 8.5 Tf 48.0 396.0 Td (- How syslog, the Apache combined format and Windows event IDs differ, and how to) Tj ET
+BT /F1 8.5 Tf 34.0 384.5 Td (fit them into one event model.) Tj ET
+BT /F1 8.5 Tf 48.0 373.0 Td (- Named-group regex, and how to read a file line by line without crashing on a) Tj ET
+BT /F1 8.5 Tf 34.0 361.5 Td (strange line.) Tj ET
+BT /F1 8.5 Tf 48.0 350.1 Td (- Why a sliding window beats a fixed bucket: one burst gives one alert, even when) Tj ET
+BT /F1 8.5 Tf 34.0 338.6 Td (it crosses a minute boundary.) Tj ET
+BT /F1 8.5 Tf 48.0 327.1 Td (- How to make severity explainable, and why untrusted log text must be escaped) Tj ET
+BT /F1 8.5 Tf 34.0 315.6 Td (before it goes into HTML.) Tj ET
+BT /F1 8.5 Tf 48.0 304.2 Td (- How to test for false positives, not only for missed attacks.) Tj ET
+BT /F2 10.0 Tf 34.0 274.7 Td (Challenges Faced) Tj ET
+BT /F1 8.5 Tf 48.0 263.3 Td (- Syslog has no year, so I watch the month number and add one year when a January) Tj ET
+BT /F1 8.5 Tf 34.0 251.8 Td (line follows a December line.) Tj ET
+BT /F1 8.5 Tf 48.0 240.3 Td (- The useradd[pid]: prefix broke my new-user pattern and left lines unparsed; an) Tj ET
+BT /F1 8.5 Tf 34.0 228.8 Td (optional prefix fixed it.) Tj ET
+BT /F1 8.5 Tf 48.0 217.4 Td (- One web scan fired both halves of R7, and merging then double counted the) Tj ET
+BT /F1 8.5 Tf 34.0 205.9 Td (requests; the merge keeps the larger count.) Tj ET
+BT /F1 8.5 Tf 48.0 194.4 Td (- Spraying named the alphabetically first user \("admin"\) and inflated the) Tj ET
+BT /F1 8.5 Tf 34.0 182.9 Td (severity; R2 now leaves the user field empty.) Tj ET
+BT /F1 8.5 Tf 48.0 171.5 Td (- A PowerShell CSV starts with a byte order mark, so the parser reads utf-8-sig.) Tj ET
+BT /F2 10.0 Tf 34.0 142.0 Td (Final Outcome) Tj ET
+BT /F1 8.5 Tf 48.0 130.6 Td (- One command analyzes 2,526 events and writes four report files.) Tj ET
+BT /F1 8.5 Tf 48.0 119.1 Td (- 17 alerts \(8 Critical, 6 High, 2 Medium, 1 Low\), each with time, source IP,) Tj ET
+BT /F1 8.5 Tf 34.0 107.6 Td (event type, severity, evidence and actions.) Tj ET
+BT /F1 8.5 Tf 48.0 96.1 Td (- 14 of 14 planted incidents found, and 0 alerts on clean logs.) Tj ET
+BT /F1 8.5 Tf 48.0 84.7 Td (- 88 tests pass; no third-party package; the tool only reads files and never uses) Tj ET
+BT /F1 8.5 Tf 34.0 73.2 Td (the network.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000005446 00000 n 
+0000005543 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5645
+%%EOF

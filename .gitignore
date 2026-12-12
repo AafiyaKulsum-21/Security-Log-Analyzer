@@ -1,0 +1,11 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Private data from real machines. Never commit these.
+real_logs/
+real_output/
+
+# Editor files
+.vscode/
+.DS_Store

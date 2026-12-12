@@ -1,0 +1,273 @@
+Dec  5 09:45:21 srv-app01 sshd[20090]: Failed password for santosh from 192.168.1.31 port 42582 ssh2
+Dec  5 09:46:29 srv-app01 sshd[20090]: Accepted password for santosh from 192.168.1.31 port 58089 ssh2
+Dec  5 09:46:30 srv-app01 sshd[20090]: pam_unix(sshd:session): session opened for user santosh by (uid=0)
+Dec  5 11:11:29 srv-app01 sshd[20090]: pam_unix(sshd:session): session closed for user santosh
+Dec  5 13:15:14 srv-app01 sshd[20009]: Accepted password for arjun from 192.168.1.23 port 57870 ssh2
+Dec  5 13:15:15 srv-app01 sshd[20009]: pam_unix(sshd:session): session opened for user arjun by (uid=0)
+Dec  5 13:45:05 srv-app01 sudo[20097]:    arjun : TTY=pts/0 ; PWD=/home/arjun ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  5 14:02:00 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 43941 ssh2
+Dec  5 14:02:05 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 58037 ssh2
+Dec  5 14:02:10 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 49689 ssh2
+Dec  5 14:02:16 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 44138 ssh2
+Dec  5 14:02:21 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 51390 ssh2
+Dec  5 14:02:27 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 50060 ssh2
+Dec  5 14:02:32 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 54829 ssh2
+Dec  5 14:02:38 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 54292 ssh2
+Dec  5 14:02:43 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 58130 ssh2
+Dec  5 14:02:48 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 42718 ssh2
+Dec  5 14:02:54 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 56538 ssh2
+Dec  5 14:02:59 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 45983 ssh2
+Dec  5 14:03:05 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 53027 ssh2
+Dec  5 14:03:10 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 56741 ssh2
+Dec  5 14:03:16 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 46385 ssh2
+Dec  5 14:03:21 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 44643 ssh2
+Dec  5 14:03:26 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 47269 ssh2
+Dec  5 14:03:32 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 40547 ssh2
+Dec  5 14:03:37 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 46510 ssh2
+Dec  5 14:03:43 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 51597 ssh2
+Dec  5 14:03:48 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 57222 ssh2
+Dec  5 14:03:54 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 59691 ssh2
+Dec  5 14:03:59 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 44973 ssh2
+Dec  5 14:04:05 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 58444 ssh2
+Dec  5 14:04:10 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 57385 ssh2
+Dec  5 14:04:15 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 57204 ssh2
+Dec  5 14:04:21 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 41539 ssh2
+Dec  5 14:04:26 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 57470 ssh2
+Dec  5 14:04:32 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 51883 ssh2
+Dec  5 14:04:37 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 57676 ssh2
+Dec  5 14:04:43 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 47550 ssh2
+Dec  5 14:04:48 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 57395 ssh2
+Dec  5 14:04:53 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 45464 ssh2
+Dec  5 14:04:59 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 52270 ssh2
+Dec  5 14:05:04 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 45201 ssh2
+Dec  5 14:05:10 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 43281 ssh2
+Dec  5 14:05:15 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 45427 ssh2
+Dec  5 14:05:21 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 60804 ssh2
+Dec  5 14:05:26 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 60785 ssh2
+Dec  5 14:05:31 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 60256 ssh2
+Dec  5 14:05:37 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 47414 ssh2
+Dec  5 14:05:42 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 44982 ssh2
+Dec  5 14:05:48 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 57721 ssh2
+Dec  5 14:05:53 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 59977 ssh2
+Dec  5 14:05:59 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 53894 ssh2
+Dec  5 14:06:04 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 46625 ssh2
+Dec  5 14:06:10 srv-app01 sshd[31100]: Connection closed by authenticating user root 203.0.113.45 port 49123 [preauth]
+Dec  5 14:14:14 srv-app01 sshd[20009]: pam_unix(sshd:session): session closed for user arjun
+Dec  5 14:14:17 srv-app01 sshd[20009]: Disconnected from 192.168.1.23 port 57870
+Dec  5 15:20:14 srv-app01 sshd[20055]: Failed password for arjun from 192.168.1.24 port 43349 ssh2
+Dec  5 15:21:17 srv-app01 sshd[20055]: Accepted password for arjun from 192.168.1.24 port 43039 ssh2
+Dec  5 15:21:18 srv-app01 sshd[20055]: pam_unix(sshd:session): session opened for user arjun by (uid=0)
+Dec  5 16:11:17 srv-app01 sshd[20055]: pam_unix(sshd:session): session closed for user arjun
+Dec  5 17:36:32 srv-app01 sshd[20045]: Failed password for meera from 192.168.1.24 port 53746 ssh2
+Dec  5 17:38:01 srv-app01 sshd[20045]: Accepted password for meera from 192.168.1.24 port 47223 ssh2
+Dec  5 17:38:02 srv-app01 sshd[20045]: pam_unix(sshd:session): session opened for user meera by (uid=0)
+Dec  5 18:18:01 srv-app01 sshd[20045]: pam_unix(sshd:session): session closed for user meera
+Dec  6 10:15:00 srv-app01 sshd[31200]: Failed password for arjun from 203.0.113.77 port 41602 ssh2
+Dec  6 10:15:50 srv-app01 sshd[31200]: Failed password for meera from 203.0.113.77 port 53135 ssh2
+Dec  6 10:16:40 srv-app01 sshd[31200]: Failed password for rahul from 203.0.113.77 port 49715 ssh2
+Dec  6 10:17:30 srv-app01 sshd[31200]: Failed password for kavya from 203.0.113.77 port 52772 ssh2
+Dec  6 10:18:20 srv-app01 sshd[31200]: Failed password for santosh from 203.0.113.77 port 57096 ssh2
+Dec  6 10:19:10 srv-app01 sshd[31200]: Failed password for nisha from 203.0.113.77 port 53803 ssh2
+Dec  6 10:20:00 srv-app01 sshd[31200]: Failed password for vikram from 203.0.113.77 port 55615 ssh2
+Dec  6 10:20:50 srv-app01 sshd[31200]: Failed password for invalid user admin from 203.0.113.77 port 55335 ssh2
+Dec  6 10:21:40 srv-app01 sshd[31200]: Failed password for invalid user test from 203.0.113.77 port 50548 ssh2
+Dec  6 10:22:30 srv-app01 sshd[31200]: Failed password for invalid user ubuntu from 203.0.113.77 port 44460 ssh2
+Dec  6 10:23:20 srv-app01 sshd[31200]: Failed password for invalid user oracle from 203.0.113.77 port 49830 ssh2
+Dec  6 10:24:10 srv-app01 sshd[31200]: Failed password for invalid user postgres from 203.0.113.77 port 40011 ssh2
+Dec  6 13:05:54 srv-app01 sshd[20105]: Accepted password for nisha from 192.168.1.24 port 52455 ssh2
+Dec  6 13:05:55 srv-app01 sshd[20105]: pam_unix(sshd:session): session opened for user nisha by (uid=0)
+Dec  6 14:13:42 srv-app01 sshd[20123]: Accepted publickey for meera from 192.168.1.31 port 42339 ssh2: RSA SHA256:f1f86214b1b462c040968e2e
+Dec  6 14:13:43 srv-app01 sshd[20123]: pam_unix(sshd:session): session opened for user meera by (uid=0)
+Dec  6 14:31:54 srv-app01 sshd[20105]: pam_unix(sshd:session): session closed for user nisha
+Dec  6 14:47:05 srv-app01 sudo[20130]:    santosh : TTY=pts/0 ; PWD=/home/santosh ; USER=root ; COMMAND=/bin/systemctl status sshd
+Dec  6 14:49:42 srv-app01 sshd[20123]: pam_unix(sshd:session): session closed for user meera
+Dec  7 09:37:14 srv-app01 sshd[20188]: Failed password for santosh from 10.0.0.22 port 50076 ssh2
+Dec  7 09:38:20 srv-app01 sshd[20188]: Accepted password for santosh from 10.0.0.22 port 47846 ssh2
+Dec  7 09:38:21 srv-app01 sshd[20188]: pam_unix(sshd:session): session opened for user santosh by (uid=0)
+Dec  7 10:21:01 srv-app01 sshd[20261]: Accepted password for meera from 192.168.1.24 port 59282 ssh2
+Dec  7 10:21:02 srv-app01 sshd[20261]: pam_unix(sshd:session): session opened for user meera by (uid=0)
+Dec  7 10:35:01 srv-app01 sshd[20261]: pam_unix(sshd:session): session closed for user meera
+Dec  7 10:47:14 srv-app01 sshd[20197]: Failed password for arjun from 10.0.0.15 port 58015 ssh2
+Dec  7 10:48:34 srv-app01 sshd[20197]: Accepted password for arjun from 10.0.0.15 port 45410 ssh2
+Dec  7 10:48:35 srv-app01 sshd[20197]: pam_unix(sshd:session): session opened for user arjun by (uid=0)
+Dec  7 10:55:20 srv-app01 sshd[20188]: pam_unix(sshd:session): session closed for user santosh
+Dec  7 10:56:12 srv-app01 sshd[20283]: Failed password for arjun from 192.168.1.24 port 49125 ssh2
+Dec  7 10:57:02 srv-app01 sshd[20283]: Accepted password for arjun from 192.168.1.24 port 55906 ssh2
+Dec  7 10:57:03 srv-app01 sshd[20283]: pam_unix(sshd:session): session opened for user arjun by (uid=0)
+Dec  7 11:03:05 srv-app01 sudo[20354]:    nisha : TTY=pts/0 ; PWD=/home/nisha ; USER=root ; COMMAND=/bin/systemctl status sshd
+Dec  7 11:18:02 srv-app01 sshd[20283]: pam_unix(sshd:session): session closed for user arjun
+Dec  7 12:10:34 srv-app01 sshd[20197]: pam_unix(sshd:session): session closed for user arjun
+Dec  7 12:11:51 srv-app01 sshd[20347]: Failed password for arjun from 192.168.1.24 port 49127 ssh2
+Dec  7 12:12:34 srv-app01 sshd[20347]: Accepted password for arjun from 192.168.1.24 port 55159 ssh2
+Dec  7 12:12:35 srv-app01 sshd[20347]: pam_unix(sshd:session): session opened for user arjun by (uid=0)
+Dec  7 12:26:34 srv-app01 sshd[20347]: pam_unix(sshd:session): session closed for user arjun
+Dec  7 12:45:19 srv-app01 sshd[20223]: Accepted password for meera from 10.0.0.22 port 52236 ssh2
+Dec  7 12:45:20 srv-app01 sshd[20223]: pam_unix(sshd:session): session opened for user meera by (uid=0)
+Dec  7 13:56:19 srv-app01 sshd[20223]: pam_unix(sshd:session): session closed for user meera
+Dec  7 14:14:08 srv-app01 sshd[20156]: Accepted publickey for santosh from 10.0.0.15 port 41543 ssh2: RSA SHA256:ef7c6682ad24d37f8a2fd30e
+Dec  7 14:14:09 srv-app01 sshd[20156]: pam_unix(sshd:session): session opened for user santosh by (uid=0)
+Dec  7 15:06:08 srv-app01 sshd[20156]: pam_unix(sshd:session): session closed for user santosh
+Dec  7 16:15:50 srv-app01 sshd[20314]: Accepted password for santosh from 10.0.0.22 port 46239 ssh2
+Dec  7 16:15:51 srv-app01 sshd[20314]: pam_unix(sshd:session): session opened for user santosh by (uid=0)
+Dec  7 16:55:46 srv-app01 sshd[20318]: Accepted password for kavya from 10.0.0.15 port 43224 ssh2
+Dec  7 16:55:47 srv-app01 sshd[20318]: pam_unix(sshd:session): session opened for user kavya by (uid=0)
+Dec  7 17:43:46 srv-app01 sshd[20318]: pam_unix(sshd:session): session closed for user kavya
+Dec  7 17:44:50 srv-app01 sshd[20314]: pam_unix(sshd:session): session closed for user santosh
+Dec  7 22:40:12 srv-app01 sshd[31300]: Failed password for invalid user admin from 198.51.100.23 port 42453 ssh2
+Dec  7 22:41:07 srv-app01 sshd[31300]: Failed password for invalid user test from 198.51.100.23 port 48235 ssh2
+Dec  7 22:42:02 srv-app01 sshd[31300]: Failed password for invalid user oracle from 198.51.100.23 port 58211 ssh2
+Dec  7 22:42:57 srv-app01 sshd[31300]: Failed password for invalid user ubuntu from 198.51.100.23 port 50210 ssh2
+Dec  7 22:43:52 srv-app01 sshd[31300]: Failed password for invalid user postgres from 198.51.100.23 port 46840 ssh2
+Dec  7 22:44:47 srv-app01 sshd[31300]: Failed password for invalid user guest from 198.51.100.23 port 60090 ssh2
+Dec  7 22:45:42 srv-app01 sshd[31300]: Failed password for invalid user deploy from 198.51.100.23 port 59463 ssh2
+Dec  7 22:46:37 srv-app01 sshd[31300]: Failed password for invalid user admin from 198.51.100.23 port 42189 ssh2
+Dec  7 22:47:32 srv-app01 sshd[31300]: Failed password for invalid user ubuntu from 198.51.100.23 port 41940 ssh2
+Dec  8 09:30:00 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 53447 ssh2
+Dec  8 09:30:09 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 44597 ssh2
+Dec  8 09:30:18 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 44711 ssh2
+Dec  8 09:30:27 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 55759 ssh2
+Dec  8 09:30:36 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 45251 ssh2
+Dec  8 09:30:45 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 47945 ssh2
+Dec  8 09:30:54 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 52820 ssh2
+Dec  8 09:31:03 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 45224 ssh2
+Dec  8 09:31:12 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 53730 ssh2
+Dec  8 09:31:21 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 52812 ssh2
+Dec  8 09:31:30 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 59379 ssh2
+Dec  8 09:31:39 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 46336 ssh2
+Dec  8 09:31:48 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 48145 ssh2
+Dec  8 09:31:57 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 51482 ssh2
+Dec  8 09:32:06 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 42311 ssh2
+Dec  8 09:32:15 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 47415 ssh2
+Dec  8 09:32:24 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 49051 ssh2
+Dec  8 09:32:33 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 44601 ssh2
+Dec  8 09:32:42 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 53154 ssh2
+Dec  8 09:32:51 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 44045 ssh2
+Dec  8 09:34:00 srv-app01 sshd[31400]: Accepted password for rahul from 198.51.100.90 port 59199 ssh2
+Dec  8 09:34:02 srv-app01 sshd[31400]: Accepted password for rahul from 198.51.100.90 port 44975 ssh2
+Dec  8 09:34:03 srv-app01 sshd[31400]: pam_unix(sshd:session): session opened for user rahul by (uid=0)
+Dec  8 09:45:59 srv-app01 sshd[20418]: Failed password for santosh from 10.0.0.22 port 56477 ssh2
+Dec  8 09:47:20 srv-app01 sshd[20418]: Accepted password for santosh from 10.0.0.22 port 57403 ssh2
+Dec  8 09:47:21 srv-app01 sshd[20418]: pam_unix(sshd:session): session opened for user santosh by (uid=0)
+Dec  8 09:57:02 srv-app01 sshd[31400]: pam_unix(sshd:session): session closed for user rahul
+Dec  8 10:00:29 srv-app01 sshd[20491]: Accepted password for kavya from 192.168.1.31 port 43276 ssh2
+Dec  8 10:00:30 srv-app01 sshd[20491]: pam_unix(sshd:session): session opened for user kavya by (uid=0)
+Dec  8 10:32:29 srv-app01 sshd[20491]: pam_unix(sshd:session): session closed for user kavya
+Dec  8 10:43:55 srv-app01 sshd[20434]: Accepted password for arjun from 10.0.0.22 port 58667 ssh2
+Dec  8 10:43:56 srv-app01 sshd[20434]: pam_unix(sshd:session): session opened for user arjun by (uid=0)
+Dec  8 10:57:20 srv-app01 sshd[20418]: pam_unix(sshd:session): session closed for user santosh
+Dec  8 10:57:26 srv-app01 sshd[20418]: Disconnected from 10.0.0.22 port 57403
+Dec  8 11:25:20 srv-app01 sshd[20378]: Failed password for arjun from 192.168.1.24 port 41921 ssh2
+Dec  8 11:26:31 srv-app01 sshd[20378]: Accepted password for arjun from 192.168.1.24 port 45394 ssh2
+Dec  8 11:26:32 srv-app01 sshd[20378]: pam_unix(sshd:session): session opened for user arjun by (uid=0)
+Dec  8 12:04:55 srv-app01 sshd[20434]: pam_unix(sshd:session): session closed for user arjun
+Dec  8 12:04:58 srv-app01 sshd[20434]: Disconnected from 10.0.0.22 port 58667
+Dec  8 12:20:31 srv-app01 sshd[20378]: pam_unix(sshd:session): session closed for user arjun
+Dec  8 12:20:57 srv-app01 sshd[20378]: Disconnected from 192.168.1.24 port 45394
+Dec  8 13:27:44 srv-app01 sshd[20414]: Accepted password for vikram from 10.0.0.15 port 55947 ssh2
+Dec  8 13:27:45 srv-app01 sshd[20414]: pam_unix(sshd:session): session opened for user vikram by (uid=0)
+Dec  8 14:09:44 srv-app01 sshd[20414]: pam_unix(sshd:session): session closed for user vikram
+Dec  8 14:09:46 srv-app01 sshd[20414]: Disconnected from 10.0.0.15 port 55947
+Dec  8 15:56:05 srv-app01 sudo[20498]:    arjun : TTY=pts/0 ; PWD=/home/arjun ; USER=root ; COMMAND=/bin/systemctl restart nginx
+Dec  8 18:32:20 srv-app01 sshd[20451]: Failed password for kavya from 10.0.0.22 port 47821 ssh2
+Dec  8 18:33:20 srv-app01 sshd[20451]: Accepted password for kavya from 10.0.0.22 port 48703 ssh2
+Dec  8 18:33:21 srv-app01 sshd[20451]: pam_unix(sshd:session): session opened for user kavya by (uid=0)
+Dec  8 20:03:20 srv-app01 sshd[20451]: pam_unix(sshd:session): session closed for user kavya
+Dec  9 03:04:12 srv-app01 sshd[31500]: Accepted password for kavya from 192.0.2.55 port 50730 ssh2
+Dec  9 03:04:13 srv-app01 sshd[31500]: pam_unix(sshd:session): session opened for user kavya by (uid=0)
+Dec  9 03:24:12 srv-app01 sshd[31500]: pam_unix(sshd:session): session closed for user kavya
+Dec  9 11:02:19 srv-app01 sshd[20586]: Accepted publickey for meera from 10.0.0.15 port 41307 ssh2: RSA SHA256:01d57e1ff7af4712fd6b9108
+Dec  9 11:02:20 srv-app01 sshd[20586]: pam_unix(sshd:session): session opened for user meera by (uid=0)
+Dec  9 11:28:53 srv-app01 sshd[20526]: Accepted publickey for rahul from 192.168.1.31 port 60043 ssh2: RSA SHA256:a3de2dde23040292bc72ba4e
+Dec  9 11:28:54 srv-app01 sshd[20526]: pam_unix(sshd:session): session opened for user rahul by (uid=0)
+Dec  9 11:51:19 srv-app01 sshd[20586]: pam_unix(sshd:session): session closed for user meera
+Dec  9 11:51:45 srv-app01 sshd[20586]: Disconnected from 10.0.0.15 port 41307
+Dec  9 12:01:42 srv-app01 sshd[20599]: Accepted publickey for vikram from 192.168.1.24 port 49129 ssh2: RSA SHA256:2564ad2f2bd7547d602b7a05
+Dec  9 12:01:43 srv-app01 sshd[20599]: pam_unix(sshd:session): session opened for user vikram by (uid=0)
+Dec  9 12:54:53 srv-app01 sshd[20526]: pam_unix(sshd:session): session closed for user rahul
+Dec  9 13:01:42 srv-app01 sshd[20599]: pam_unix(sshd:session): session closed for user vikram
+Dec  9 13:02:04 srv-app01 sshd[20599]: Disconnected from 192.168.1.24 port 49129
+Dec  9 14:42:54 srv-app01 sshd[20607]: Accepted password for rahul from 10.0.0.22 port 49840 ssh2
+Dec  9 14:42:55 srv-app01 sshd[20607]: pam_unix(sshd:session): session opened for user rahul by (uid=0)
+Dec  9 16:12:54 srv-app01 sshd[20607]: pam_unix(sshd:session): session closed for user rahul
+Dec  9 16:14:05 srv-app01 sudo[20678]:    meera : TTY=pts/0 ; PWD=/home/meera ; USER=root ; COMMAND=/bin/systemctl restart nginx
+Dec  9 16:25:47 srv-app01 sshd[20671]: Failed password for santosh from 192.168.1.23 port 56199 ssh2
+Dec  9 16:26:56 srv-app01 sshd[20671]: Accepted password for santosh from 192.168.1.23 port 53095 ssh2
+Dec  9 16:26:57 srv-app01 sshd[20671]: pam_unix(sshd:session): session opened for user santosh by (uid=0)
+Dec  9 17:08:12 srv-app01 sshd[20634]: Accepted publickey for kavya from 192.168.1.31 port 52423 ssh2: RSA SHA256:f36a3307488809fc34c1310e
+Dec  9 17:08:13 srv-app01 sshd[20634]: pam_unix(sshd:session): session opened for user kavya by (uid=0)
+Dec  9 17:16:12 srv-app01 sshd[20634]: pam_unix(sshd:session): session closed for user kavya
+Dec  9 17:16:28 srv-app01 sshd[20634]: Disconnected from 192.168.1.31 port 52423
+Dec  9 17:44:58 srv-app01 sshd[20562]: Failed password for meera from 10.0.0.15 port 44884 ssh2
+Dec  9 17:45:27 srv-app01 sshd[20562]: Accepted password for meera from 10.0.0.15 port 57877 ssh2
+Dec  9 17:45:28 srv-app01 sshd[20562]: pam_unix(sshd:session): session opened for user meera by (uid=0)
+Dec  9 17:54:56 srv-app01 sshd[20671]: pam_unix(sshd:session): session closed for user santosh
+Dec  9 18:37:27 srv-app01 sshd[20562]: pam_unix(sshd:session): session closed for user meera
+Dec 10 09:47:39 srv-app01 sshd[20745]: Failed password for meera from 192.168.1.23 port 60359 ssh2
+Dec 10 09:48:01 srv-app01 sshd[20745]: Accepted password for meera from 192.168.1.23 port 44993 ssh2
+Dec 10 09:48:02 srv-app01 sshd[20745]: pam_unix(sshd:session): session opened for user meera by (uid=0)
+Dec 10 10:26:26 srv-app01 sshd[20701]: Accepted password for nisha from 192.168.1.24 port 53624 ssh2
+Dec 10 10:26:27 srv-app01 sshd[20701]: pam_unix(sshd:session): session opened for user nisha by (uid=0)
+Dec 10 10:27:23 srv-app01 sshd[20827]: Accepted password for kavya from 10.0.0.15 port 54270 ssh2
+Dec 10 10:27:24 srv-app01 sshd[20827]: pam_unix(sshd:session): session opened for user kavya by (uid=0)
+Dec 10 10:53:01 srv-app01 sshd[20745]: pam_unix(sshd:session): session closed for user meera
+Dec 10 11:18:40 srv-app01 sshd[31600]: Accepted password for santosh from 192.168.1.23 port 57178 ssh2
+Dec 10 11:18:41 srv-app01 sshd[31600]: pam_unix(sshd:session): session opened for user santosh by (uid=0)
+Dec 10 11:20:40 srv-app01 sudo[31601]:    santosh : TTY=pts/0 ; PWD=/home/santosh ; USER=root ; COMMAND=/usr/sbin/useradd backup_svc
+Dec 10 11:21:00 srv-app01 sshd[31601]: useradd[5521]: new user: name=backup_svc, UID=1004, GID=1004, home=/home/backup_svc, shell=/bin/bash
+Dec 10 11:23:40 srv-app01 sudo[31602]:    santosh : TTY=pts/0 ; PWD=/home/santosh ; USER=root ; COMMAND=/usr/sbin/visudo
+Dec 10 11:24:26 srv-app01 sshd[20701]: pam_unix(sshd:session): session closed for user nisha
+Dec 10 11:24:51 srv-app01 sshd[20701]: Disconnected from 192.168.1.24 port 53624
+Dec 10 11:38:23 srv-app01 sshd[20827]: pam_unix(sshd:session): session closed for user kavya
+Dec 10 12:43:40 srv-app01 sshd[31600]: pam_unix(sshd:session): session closed for user santosh
+Dec 10 12:58:54 srv-app01 sshd[20679]: Accepted publickey for arjun from 10.0.0.22 port 55225 ssh2: RSA SHA256:4878f982129128c31244cee1
+Dec 10 12:58:55 srv-app01 sshd[20679]: pam_unix(sshd:session): session opened for user arjun by (uid=0)
+Dec 10 13:52:54 srv-app01 sshd[20679]: pam_unix(sshd:session): session closed for user arjun
+Dec 10 15:17:48 srv-app01 sshd[20729]: Accepted password for rahul from 192.168.1.31 port 42683 ssh2
+Dec 10 15:17:49 srv-app01 sshd[20729]: pam_unix(sshd:session): session opened for user rahul by (uid=0)
+Dec 10 15:45:12 srv-app01 sshd[20774]: Accepted password for santosh from 10.0.0.15 port 60553 ssh2
+Dec 10 15:45:13 srv-app01 sshd[20774]: pam_unix(sshd:session): session opened for user santosh by (uid=0)
+Dec 10 16:28:12 srv-app01 sshd[20774]: pam_unix(sshd:session): session closed for user santosh
+Dec 10 16:31:48 srv-app01 sshd[20729]: pam_unix(sshd:session): session closed for user rahul
+Dec 10 16:32:00 srv-app01 sshd[20729]: Disconnected from 192.168.1.31 port 42683
+Dec 10 16:43:42 srv-app01 sshd[20769]: Failed password for santosh from 192.168.1.24 port 45366 ssh2
+Dec 10 16:44:16 srv-app01 sshd[20769]: Accepted password for santosh from 192.168.1.24 port 50192 ssh2
+Dec 10 16:44:17 srv-app01 sshd[20769]: pam_unix(sshd:session): session opened for user santosh by (uid=0)
+Dec 10 16:52:16 srv-app01 sshd[20769]: pam_unix(sshd:session): session closed for user santosh
+Dec 10 17:29:05 srv-app01 sudo[20834]:    kavya : TTY=pts/0 ; PWD=/home/kavya ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 10 18:24:30 srv-app01 sshd[20702]: Accepted publickey for santosh from 192.168.1.23 port 49784 ssh2: RSA SHA256:7191279a646f8ea6ac7e8fb2
+Dec 10 18:24:31 srv-app01 sshd[20702]: pam_unix(sshd:session): session opened for user santosh by (uid=0)
+Dec 10 18:50:02 srv-app01 sshd[20797]: Accepted password for santosh from 192.168.1.23 port 52142 ssh2
+Dec 10 18:50:03 srv-app01 sshd[20797]: pam_unix(sshd:session): session opened for user santosh by (uid=0)
+Dec 10 19:17:30 srv-app01 sshd[20702]: pam_unix(sshd:session): session closed for user santosh
+Dec 10 19:17:45 srv-app01 sshd[20702]: Disconnected from 192.168.1.23 port 49784
+Dec 10 20:17:02 srv-app01 sshd[20797]: pam_unix(sshd:session): session closed for user santosh
+Dec 10 20:17:30 srv-app01 sshd[20797]: Disconnected from 192.168.1.23 port 52142
+Dec 11 09:03:35 srv-app01 sshd[20911]: Accepted publickey for meera from 192.168.1.31 port 44137 ssh2: RSA SHA256:9da39984fb29dc69cbee3c1d
+Dec 11 09:03:36 srv-app01 sshd[20911]: pam_unix(sshd:session): session opened for user meera by (uid=0)
+Dec 11 10:01:40 srv-app01 sshd[21038]: Accepted password for kavya from 10.0.0.15 port 45189 ssh2
+Dec 11 10:01:41 srv-app01 sshd[21038]: pam_unix(sshd:session): session opened for user kavya by (uid=0)
+Dec 11 10:03:10 srv-app01 sshd[20972]: Accepted publickey for vikram from 192.168.1.24 port 58651 ssh2: RSA SHA256:8d836298cb742ac1a2bf982f
+Dec 11 10:03:11 srv-app01 sshd[20972]: pam_unix(sshd:session): session opened for user vikram by (uid=0)
+Dec 11 10:07:40 srv-app01 sshd[21038]: pam_unix(sshd:session): session closed for user kavya
+Dec 11 10:16:37 srv-app01 sshd[20856]: Failed password for rahul from 192.168.1.24 port 58672 ssh2
+Dec 11 10:17:56 srv-app01 sshd[20856]: Accepted publickey for rahul from 192.168.1.24 port 59999 ssh2: RSA SHA256:4a94f9052422a0c1791998ac
+Dec 11 10:17:57 srv-app01 sshd[20856]: pam_unix(sshd:session): session opened for user rahul by (uid=0)
+Dec 11 10:19:35 srv-app01 sshd[20911]: pam_unix(sshd:session): session closed for user meera
+Dec 11 10:30:22 srv-app01 sshd[20999]: Accepted publickey for vikram from 10.0.0.15 port 43427 ssh2: RSA SHA256:47936b8c424d6a87b0598b02
+Dec 11 10:30:23 srv-app01 sshd[20999]: pam_unix(sshd:session): session opened for user vikram by (uid=0)
+Dec 11 10:59:56 srv-app01 sshd[20856]: pam_unix(sshd:session): session closed for user rahul
+Dec 11 11:00:19 srv-app01 sshd[20856]: Disconnected from 192.168.1.24 port 59999
+Dec 11 11:22:10 srv-app01 sshd[20972]: pam_unix(sshd:session): session closed for user vikram
+Dec 11 11:45:22 srv-app01 sshd[20999]: pam_unix(sshd:session): session closed for user vikram
+Dec 11 11:45:32 srv-app01 sshd[20999]: Disconnected from 10.0.0.15 port 43427
+Dec 11 13:53:05 srv-app01 sudo[21045]:    arjun : TTY=pts/0 ; PWD=/home/arjun ; USER=root ; COMMAND=/bin/systemctl restart nginx
+Dec 11 18:03:39 srv-app01 sshd[20952]: Accepted publickey for rahul from 10.0.0.22 port 46808 ssh2: RSA SHA256:2cf1fcfa7893b1338c1207d1
+Dec 11 18:03:40 srv-app01 sshd[20952]: pam_unix(sshd:session): session opened for user rahul by (uid=0)
+Dec 11 18:14:49 srv-app01 sshd[20945]: Accepted password for santosh from 10.0.0.22 port 54507 ssh2
+Dec 11 18:14:50 srv-app01 sshd[20945]: pam_unix(sshd:session): session opened for user santosh by (uid=0)
+Dec 11 18:23:30 srv-app01 sshd[20892]: Accepted publickey for meera from 192.168.1.31 port 53942 ssh2: RSA SHA256:4582321d04df00923d0315f3
+Dec 11 18:23:31 srv-app01 sshd[20892]: pam_unix(sshd:session): session opened for user meera by (uid=0)
+Dec 11 18:29:30 srv-app01 sshd[20892]: pam_unix(sshd:session): session closed for user meera
+Dec 11 19:30:39 srv-app01 sshd[20952]: pam_unix(sshd:session): session closed for user rahul
+Dec 11 19:30:48 srv-app01 sshd[20952]: Disconnected from 10.0.0.22 port 46808
+Dec 11 19:34:49 srv-app01 sshd[20945]: pam_unix(sshd:session): session closed for user santosh

@@ -1,0 +1,91 @@
+{
+  "ssh_bruteforce": {
+    "description": "R1: one IP fails SSH login many times inside a short window.",
+    "failed_attempts": 10,
+    "window_minutes": 5
+  },
+  "password_spraying": {
+    "description": "R2: one IP tries many different user names with few attempts each.",
+    "distinct_users": 8,
+    "window_minutes": 15
+  },
+  "invalid_user_probing": {
+    "description": "R3: one IP asks for user names that do not exist.",
+    "attempts": 6,
+    "window_minutes": 10
+  },
+  "compromise": {
+    "description": "R4: many failures from one IP and then a successful login.",
+    "failures_before_success": 5,
+    "success_within_minutes": 10
+  },
+  "off_hours": {
+    "description": "R5: successful login outside working hours from a new IP.",
+    "work_start_hour": 7,
+    "work_end_hour": 21
+  },
+  "privilege_change": {
+    "description": "R6: sudo command, new account, admin group change, or audit log cleared.",
+    "raise_severity_within_minutes": 30
+  },
+  "web_scanning": {
+    "description": "R7: one IP collects many errors or asks for many different paths.",
+    "error_responses": 40,
+    "distinct_paths": 60,
+    "window_minutes": 3
+  },
+  "suspicious_user_agents": {
+    "description": "R8: request user agent matches a known scanning or attack tool.",
+    "agents": [
+      "sqlmap",
+      "nikto",
+      "nmap",
+      "masscan",
+      "dirbuster",
+      "gobuster",
+      "hydra",
+      "acunetix",
+      "wpscan"
+    ]
+  },
+  "web_login_bruteforce": {
+    "description": "R9: many failed POST logins to the login page from one IP.",
+    "attempts": 15,
+    "window_minutes": 5,
+    "login_paths": ["/login", "/wp-login.php", "/admin/login"]
+  },
+  "attack_patterns": {
+    "description": "R10: text in the request that looks like traversal or injection.",
+    "patterns": [
+      "../",
+      "..\\",
+      "etc/passwd",
+      "union select",
+      "<script",
+      "cmd.exe",
+      "/etc/shadow",
+      "select * from",
+      "or 1=1",
+      "php://input"
+    ]
+  },
+  "server_error_spike": {
+    "description": "R11: one IP causes many HTTP 500 errors in a short window.",
+    "errors": 20,
+    "window_minutes": 5
+  },
+  "windows_bruteforce": {
+    "description": "R12: one IP causes many Windows failed logon events (4625).",
+    "failed_logons": 10,
+    "window_minutes": 5
+  },
+  "report": {
+    "description": "Settings for the reports.",
+    "top_n_ips": 10,
+    "max_evidence_lines": 5
+  },
+  "trusted_ips": {
+    "description": "IPs listed here are ignored by all rules, for example your admin workstation.",
+    "ips": []
+  }
+}

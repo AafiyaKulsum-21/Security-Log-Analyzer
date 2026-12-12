@@ -1,0 +1,419 @@
+========================================================================
+SECURITY REPORT - WEEKLY
+========================================================================
+Period    : 2026-12-05 to 2026-12-11
+Generated : 2026-12-12 23:51:53
+Log files :
+  ssh      sample_logs\auth.log
+  web      sample_logs\access.log
+  windows  sample_logs\windows_security.csv
+
+1. REPORT PERIOD AND FILES
+------------------------------------------------------------------------
+  Weekly report for 2026-12-05 to 2026-12-11.
+
+2. EXECUTIVE SUMMARY
+------------------------------------------------------------------------
+  In this weekly period, 2,526 security events were analyzed. 17 alerts were raised, including 8 Critical and 6 High. The most active suspicious source was 203.0.113.45 with 3 alerts. All detections are rule based, so an analyst must check each alert.
+
+3. KEY NUMBERS
+------------------------------------------------------------------------
+  Total events               2526 events
+    from ssh                  273 events
+    from web                 2185 events
+    from windows               68 events
+  Unparsed lines                0 lines
+  Total alerts                 17
+    Critical                    8
+    High                        6
+    Medium                      2
+    Low                         1
+
+   Activity per day
+   Date           Events   Alerts
+   2026-12-05        523        3
+   2026-12-06        293        3
+   2026-12-07        373        2
+   2026-12-08        375        3
+   2026-12-09        355        3
+   2026-12-10        320        3
+   2026-12-11        287        0
+
+   Busiest day: 2026-12-05 with 523 events.
+
+4. ALERTS BY SEVERITY
+------------------------------------------------------------------------
+  ID                 Time             Source IP       Type                       Severity 
+  ALR-20261205-001   2026-12-05 14:02 203.0.113.45    brute_force_ssh            Critical 
+  ALR-20261205-002   2026-12-05 14:20 203.0.113.45    web_scanning               Critical 
+  ALR-20261206-002   2026-12-06 11:05 192.0.2.201     brute_force_windows        Critical 
+  ALR-20261208-001   2026-12-08 09:30 198.51.100.90   brute_force_ssh            Critical 
+  ALR-20261208-002   2026-12-08 09:30 198.51.100.90   possible_account_compromise Critical 
+  ALR-20261208-003   2026-12-08 13:40 192.0.2.14      web_login_bruteforce       Critical 
+  ALR-20261209-003   2026-12-09 15:55 198.51.100.88   web_attack_pattern         Critical 
+  ALR-20261210-001   2026-12-10 02:15 10.0.0.5        audit_log_cleared          Critical 
+  ALR-20261205-003   2026-12-05 14:20 203.0.113.45    suspicious_user_agent      High     
+  ALR-20261207-001   2026-12-07 10:05 10.0.0.22       privilege_change           High     
+  ALR-20261207-002   2026-12-07 22:40 198.51.100.23   invalid_user_probing       High     
+  ALR-20261209-001   2026-12-09 03:04 192.0.2.55      off_hours_login            High     
+  ALR-20261209-002   2026-12-09 15:55 198.51.100.88   suspicious_user_agent      High     
+  ALR-20261210-002   2026-12-10 11:20 192.168.1.23    privilege_change           High     
+  ALR-20261206-001   2026-12-06 10:15 203.0.113.77    password_spraying          Medium   
+  ALR-20261206-003   2026-12-06 16:10 198.51.100.66   suspicious_user_agent      Medium   
+  ALR-20261210-003   2026-12-10 17:30 203.0.113.99    server_error_spike         Low      
+
+5. TOP OFFENDING IPs
+------------------------------------------------------------------------
+  203.0.113.45      3 alerts     207 events  brute_force_ssh, suspicious_user_agent, web_scanning
+  198.51.100.90     2 alerts      22 events  brute_force_ssh, possible_account_compromise
+  198.51.100.88     2 alerts       6 events  suspicious_user_agent, web_attack_pattern
+  192.0.2.201       1 alerts      15 events  brute_force_windows
+  192.0.2.14        1 alerts      33 events  web_login_bruteforce
+  10.0.0.5          1 alerts       1 events  audit_log_cleared
+  10.0.0.22         1 alerts     172 events  privilege_change
+  198.51.100.23     1 alerts       9 events  invalid_user_probing
+  192.0.2.55        1 alerts       1 events  off_hours_login
+  192.168.1.23      1 alerts     156 events  privilege_change
+
+6. TIMELINE OF THE MOST SERIOUS INCIDENTS
+------------------------------------------------------------------------
+  14:02-14:06 Critical brute_force_ssh            203.0.113.45    46 failed SSH logins from 203.0.113.45 in under 5 minutes (threshold 1
+  14:20-14:21 Critical web_scanning               203.0.113.45    160 error responses (404 or 403) from 203.0.113.45 in under 3 minutes 
+  14:20-14:21 High     suspicious_user_agent      203.0.113.45    160 requests from 203.0.113.45 used a scanning or attack tool in the u
+  11:05-11:08 Critical brute_force_windows        192.0.2.201     14 failed Windows logons from 192.0.2.201 in under 5 minutes (threshol
+  10:05-10:07 High     privilege_change           10.0.0.22       Privilege change involving backup_svc: event 4720: A user account was 
+  22:40-22:47 High     invalid_user_probing       198.51.100.23   9 SSH logins for user names that do not exist from 198.51.100.23 (thre
+  09:30-09:32 Critical brute_force_ssh            198.51.100.90   20 failed SSH logins from 198.51.100.90 in under 5 minutes (threshold 
+  09:30-09:34 Critical possible_account_compromise 198.51.100.90   20 failed logins from 198.51.100.90, then a successful login for rahul
+  13:40-13:42 Critical web_login_bruteforce       192.0.2.14      32 failed POST logins to /login or /wp-login.php or /admin/login from 
+  03:04 High     off_hours_login            192.0.2.55      Successful login for kavya at 2026-12-09 03:04 from 192.0.2.55, outsid
+  15:55-15:56 Critical web_attack_pattern         198.51.100.88   6 requests from 198.51.100.88 contained attack patterns: ../, <script,
+  15:55-15:56 High     suspicious_user_agent      198.51.100.88   6 requests from 198.51.100.88 used a scanning or attack tool in the us
+  02:15 Critical audit_log_cleared          10.0.0.5        The Windows security audit log was cleared on 2026-12-10 at 02:15. Thi
+  11:20-11:23 High     privilege_change           192.168.1.23    Privilege change involving santosh: /usr/sbin/useradd backup_svc; new 
+
+7. DETAILED ALERTS (CRITICAL AND HIGH)
+------------------------------------------------------------------------
+  ALR-20261205-001  Critical  brute_force_ssh
+  Time        : 2026-12-05 14:02:00 to 2026-12-05 14:06:04
+  Source IP   : 203.0.113.45
+  User        : root
+  Description : 46 failed SSH logins from 203.0.113.45 in under 5 minutes (threshold 10).
+  Severity    : base High, raised to Critical because the volume was at least three times the threshold; the targeted account was a privileged one (root); the same IP caused alerts from two or more different rules.
+  Evidence    (46 events in total, first lines shown):
+    | Dec  5 14:02:00 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 43941 ssh2
+    | Dec  5 14:02:05 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 58037 ssh2
+    | Dec  5 14:04:05 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 58444 ssh2
+    | Dec  5 14:05:59 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 53894 ssh2
+    | Dec  5 14:06:04 srv-app01 sshd[31100]: Failed password for root from 203.0.113.45 port 46625 ssh2
+  Recommended actions:
+    [Immediate] Block the source IP at the firewall.
+    [Immediate] Check if any login from this IP succeeded. If it did, treat the account as compromised.
+    [Short term] Install and configure fail2ban to ban repeated SSH failures automatically.
+    [Short term] Turn off password login and allow SSH keys only.
+    [Short term] Disable direct root login (PermitRootLogin no) and limit SSH to known IP ranges.
+    [Long term] Add multi-factor authentication to remote access.
+
+  ALR-20261205-002  Critical  web_scanning
+  Time        : 2026-12-05 14:20:05 to 2026-12-05 14:21:54
+  Source IP   : 203.0.113.45
+  User        : -
+  Description : 160 error responses (404 or 403) from 203.0.113.45 in under 3 minutes (threshold 40). 160 different paths requested by 203.0.113.45 in under 3 minutes (threshold 60).
+  Severity    : base Medium, raised to Critical because the volume was at least three times the threshold; the same IP caused alerts from two or more different rules.
+  Evidence    (160 events in total, first lines shown):
+    | 203.0.113.45 - - [05/Dec/2026:14:20:05 +0000] "GET /admin HTTP/1.1" 403 387 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+    | 203.0.113.45 - - [05/Dec/2026:14:20:05 +0000] "GET /admin/login HTTP/1.1" 404 826 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+    | 203.0.113.45 - - [05/Dec/2026:14:21:00 +0000] "GET /backup/db_041.sql HTTP/1.1" 404 766 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+    | 203.0.113.45 - - [05/Dec/2026:14:21:53 +0000] "GET /backup/db_119.sql HTTP/1.1" 404 565 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+    | 203.0.113.45 - - [05/Dec/2026:14:21:54 +0000] "GET /backup/db_120.sql HTTP/1.1" 404 470 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+  Recommended actions:
+    [Immediate] Rate limit or block the source IP at the web server or web application firewall.
+    [Short term] Remove exposed admin, backup and config paths from the web root.
+    [Short term] Search the server for files that should not be public, such as .env, .git and backups.
+    [Long term] Put the site behind a web application firewall and watch 404 spikes.
+
+  ALR-20261205-003  High  suspicious_user_agent
+  Time        : 2026-12-05 14:20:05 to 2026-12-05 14:21:54
+  Source IP   : 203.0.113.45
+  User        : -
+  Description : 160 requests from 203.0.113.45 used a scanning or attack tool in the user agent: Mozilla/5.0 (compatible; Nmap Scripting Engine)
+  Severity    : base Medium, raised to High because the same IP caused alerts from two or more different rules.
+  Evidence    (160 events in total, first lines shown):
+    | 203.0.113.45 - - [05/Dec/2026:14:20:05 +0000] "GET /admin HTTP/1.1" 403 387 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+    | 203.0.113.45 - - [05/Dec/2026:14:20:05 +0000] "GET /admin/login HTTP/1.1" 404 826 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+    | 203.0.113.45 - - [05/Dec/2026:14:21:00 +0000] "GET /backup/db_041.sql HTTP/1.1" 404 766 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+    | 203.0.113.45 - - [05/Dec/2026:14:21:53 +0000] "GET /backup/db_119.sql HTTP/1.1" 404 565 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+    | 203.0.113.45 - - [05/Dec/2026:14:21:54 +0000] "GET /backup/db_120.sql HTTP/1.1" 404 470 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+  Recommended actions:
+    [Immediate] Block the source IP and check which pages the scanner reached.
+    [Short term] Block the user agents of known scanning tools at the web server.
+    [Long term] Add bot filtering and rate limiting at the edge.
+
+  ALR-20261206-002  Critical  brute_force_windows
+  Time        : 2026-12-06 11:05:00 to 2026-12-06 11:08:02
+  Source IP   : 192.0.2.201
+  User        : Administrator
+  Description : 14 failed Windows logons from 192.0.2.201 in under 5 minutes (threshold 10).
+  Severity    : base High, raised to Critical because the targeted account was a privileged one (Administrator); a success followed the failures.
+  Evidence    (14 events in total, first lines shown):
+    | 2026-12-06 11:05:00,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.
+    | 2026-12-06 11:05:14,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.
+    | 2026-12-06 11:06:38,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.
+    | 2026-12-06 11:07:48,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.
+    | 2026-12-06 11:08:02,4625,WIN-DC01,Administrator,192.0.2.201,3,An account failed to log on. Unknown user name or bad password.
+  Recommended actions:
+    [Immediate] Block the source IP and check whether the account logged on.
+    [Immediate] If a logon succeeded, reset the account password at once.
+    [Short term] Turn on the account lockout policy and strong password rules.
+    [Short term] Disable or rename the built-in Administrator account.
+    [Long term] Add multi-factor authentication for remote desktop and network logons.
+
+  ALR-20261207-001  High  privilege_change
+  Time        : 2026-12-07 10:05:00 to 2026-12-07 10:07:00
+  Source IP   : 10.0.0.22
+  User        : backup_svc
+  Description : Privilege change involving backup_svc: event 4720: A user account was created.; event 4732: A member was added to a security-enabled local group. Group: Administrators.
+  Severity    : base High, no modifier applied.
+  Evidence    (2 events in total, first lines shown):
+    | 2026-12-07 10:05:00,4720,WIN-DC01,backup_svc,10.0.0.22,2,A user account was created.
+    | 2026-12-07 10:07:00,4732,WIN-DC01,backup_svc,10.0.0.22,2,A member was added to a security-enabled local group. Group: Administrators.
+  Recommended actions:
+    [Immediate] Confirm the change was approved by the owner of the system.
+    [Immediate] If it was not approved, remove the new account or group membership at once.
+    [Short term] Review /etc/sudoers and the local admin groups every week.
+    [Short term] Apply least privilege: give each person only the rights the job needs.
+    [Long term] Log every privilege change to a central server and link it to a change ticket.
+
+  ALR-20261207-002  High  invalid_user_probing
+  Time        : 2026-12-07 22:40:12 to 2026-12-07 22:47:32
+  Source IP   : 198.51.100.23
+  User        : admin
+  Description : 9 SSH logins for user names that do not exist from 198.51.100.23 (threshold 6 in 10 minutes).
+  Severity    : base Low, raised to High because the targeted account was a privileged one (admin); the activity happened outside working hours.
+  Evidence    (9 events in total, first lines shown):
+    | Dec  7 22:40:12 srv-app01 sshd[31300]: Failed password for invalid user admin from 198.51.100.23 port 42453 ssh2
+    | Dec  7 22:41:07 srv-app01 sshd[31300]: Failed password for invalid user test from 198.51.100.23 port 48235 ssh2
+    | Dec  7 22:43:52 srv-app01 sshd[31300]: Failed password for invalid user postgres from 198.51.100.23 port 46840 ssh2
+    | Dec  7 22:46:37 srv-app01 sshd[31300]: Failed password for invalid user admin from 198.51.100.23 port 42189 ssh2
+    | Dec  7 22:47:32 srv-app01 sshd[31300]: Failed password for invalid user ubuntu from 198.51.100.23 port 41940 ssh2
+  Recommended actions:
+    [Immediate] Confirm the account names that were tried really do not exist.
+    [Short term] Turn off password login for accounts that are not needed from outside.
+    [Long term] Reach SSH only through a VPN or an allow-list of addresses.
+
+  ALR-20261208-001  Critical  brute_force_ssh
+  Time        : 2026-12-08 09:30:00 to 2026-12-08 09:32:51
+  Source IP   : 198.51.100.90
+  User        : rahul
+  Description : 20 failed SSH logins from 198.51.100.90 in under 5 minutes (threshold 10).
+  Severity    : base High, raised to Critical because the same IP caused alerts from two or more different rules.
+  Evidence    (20 events in total, first lines shown):
+    | Dec  8 09:30:00 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 53447 ssh2
+    | Dec  8 09:30:09 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 44597 ssh2
+    | Dec  8 09:31:30 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 59379 ssh2
+    | Dec  8 09:32:42 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 53154 ssh2
+    | Dec  8 09:32:51 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 44045 ssh2
+  Recommended actions:
+    [Immediate] Block the source IP at the firewall.
+    [Immediate] Check if any login from this IP succeeded. If it did, treat the account as compromised.
+    [Short term] Install and configure fail2ban to ban repeated SSH failures automatically.
+    [Short term] Turn off password login and allow SSH keys only.
+    [Short term] Disable direct root login (PermitRootLogin no) and limit SSH to known IP ranges.
+    [Long term] Add multi-factor authentication to remote access.
+
+  ALR-20261208-002  Critical  possible_account_compromise
+  Time        : 2026-12-08 09:30:00 to 2026-12-08 09:34:00
+  Source IP   : 198.51.100.90
+  User        : rahul
+  Description : 20 failed logins from 198.51.100.90, then a successful login for rahul at 09:34.
+  Severity    : base Critical, already at the top level. Modifiers seen: the volume was at least three times the threshold; the same IP caused alerts from two or more different rules; a success followed the failures.
+  Evidence    (21 events in total, first lines shown):
+    | Dec  8 09:30:00 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 53447 ssh2
+    | Dec  8 09:30:09 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 44597 ssh2
+    | Dec  8 09:31:30 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 59379 ssh2
+    | Dec  8 09:32:51 srv-app01 sshd[31400]: Failed password for rahul from 198.51.100.90 port 44045 ssh2
+    | Dec  8 09:34:00 srv-app01 sshd[31400]: Accepted password for rahul from 198.51.100.90 port 59199 ssh2
+  Recommended actions:
+    [Immediate] Treat the account as compromised and reset its password now.
+    [Immediate] End the active sessions of that user.
+    [Immediate] Review every command run after the login, including sudo commands.
+    [Short term] Look for new accounts, changed SSH keys, changed sudoers and new cron jobs.
+    [Short term] Check the other systems that this account can reach.
+    [Long term] Add multi-factor authentication and send session logs to a central server.
+
+  ALR-20261208-003  Critical  web_login_bruteforce
+  Time        : 2026-12-08 13:40:00 to 2026-12-08 13:42:35
+  Source IP   : 192.0.2.14
+  User        : -
+  Description : 32 failed POST logins to /login or /wp-login.php or /admin/login from 192.0.2.14 in under 5 minutes (threshold 15). A successful login followed, so treat the account as compromised.
+  Severity    : base High, raised to Critical because a success followed the failures.
+  Evidence    (32 events in total, first lines shown):
+    | 192.0.2.14 - - [08/Dec/2026:13:40:00 +0000] "POST /login HTTP/1.1" 403 648 "-" "python-requests/2.31.0"
+    | 192.0.2.14 - - [08/Dec/2026:13:40:05 +0000] "POST /login HTTP/1.1" 401 579 "-" "python-requests/2.31.0"
+    | 192.0.2.14 - - [08/Dec/2026:13:41:20 +0000] "POST /login HTTP/1.1" 403 558 "-" "python-requests/2.31.0"
+    | 192.0.2.14 - - [08/Dec/2026:13:42:30 +0000] "POST /login HTTP/1.1" 401 438 "-" "python-requests/2.31.0"
+    | 192.0.2.14 - - [08/Dec/2026:13:42:35 +0000] "POST /login HTTP/1.1" 401 501 "-" "python-requests/2.31.0"
+  Recommended actions:
+    [Immediate] Block the source IP and lock the targeted accounts for a short time.
+    [Immediate] If a login succeeded, treat the account as compromised and reset the password.
+    [Short term] Add rate limiting, a CAPTCHA and account lockout to the login page.
+    [Long term] Add multi-factor authentication to the web login.
+
+  ALR-20261209-001  High  off_hours_login
+  Time        : 2026-12-09 03:04:12 to 2026-12-09 03:04:12
+  Source IP   : 192.0.2.55
+  User        : kavya
+  Description : Successful login for kavya at 2026-12-09 03:04 from 192.0.2.55, outside working hours 07:00-21:00, from an IP never used before.
+  Severity    : base Medium, raised to High because the activity happened outside working hours.
+  Evidence    (1 events in total, first lines shown):
+    | Dec  9 03:04:12 srv-app01 sshd[31500]: Accepted password for kavya from 192.0.2.55 port 50730 ssh2
+  Recommended actions:
+    [Immediate] Call the user and ask whether the login was theirs.
+    [Immediate] If it was not the user, reset the password and end the session.
+    [Short term] Limit out-of-hours logins for sensitive accounts, or require a VPN.
+    [Long term] Watch for unusual login times automatically, as this tool does.
+
+  ALR-20261209-003  Critical  web_attack_pattern
+  Time        : 2026-12-09 15:55:00 to 2026-12-09 15:56:40
+  Source IP   : 198.51.100.88
+  User        : -
+  Description : 6 requests from 198.51.100.88 contained attack patterns: ../, <script, cmd.exe, union select
+  Severity    : base High, raised to Critical because the same IP caused alerts from two or more different rules.
+  Evidence    (6 events in total, first lines shown):
+    | 198.51.100.88 - - [09/Dec/2026:15:55:00 +0000] "GET /../../../../etc/passwd HTTP/1.1" 400 682 "-" "Mozilla/5.0 (compatible; Nikto/2.5.0)"
+    | 198.51.100.88 - - [09/Dec/2026:15:55:20 +0000] "GET /download?file=../../windows/win.ini HTTP/1.1" 200 670 "-" "Mozilla/5.0 (compatible; Nikto/2.5.0)"
+    | 198.51.100.88 - - [09/Dec/2026:15:56:00 +0000] "GET /search?q=%3Cscript%3Ealert(1)%3C/script%3E HTTP/1.1" 200 1378 "-" "Mozilla/5.0 (compatible; Nikto/2.5.0)"
+    | 198.51.100.88 - - [09/Dec/2026:15:56:20 +0000] "GET /search?q=cmd.exe HTTP/1.1" 400 897 "-" "Mozilla/5.0 (compatible; Nikto/2.5.0)"
+    | 198.51.100.88 - - [09/Dec/2026:15:56:40 +0000] "GET /admin/exec?cmd=cmd.exe%20/c%20dir HTTP/1.1" 200 1693 "-" "Mozilla/5.0 (compatible; Nikto/2.5.0)"
+  Recommended actions:
+    [Immediate] Block the source IP and check whether any of the requests worked.
+    [Short term] Validate and sanitize all input on the server side, never in the browser only.
+    [Short term] Use parameterized queries instead of building SQL strings.
+    [Short term] Keep the web framework and its plugins patched.
+    [Long term] Add a web application firewall and a code review checklist for input handling.
+
+  ALR-20261209-002  High  suspicious_user_agent
+  Time        : 2026-12-09 15:55:00 to 2026-12-09 15:56:40
+  Source IP   : 198.51.100.88
+  User        : -
+  Description : 6 requests from 198.51.100.88 used a scanning or attack tool in the user agent: Mozilla/5.0 (compatible; Nikto/2.5.0)
+  Severity    : base Medium, raised to High because the same IP caused alerts from two or more different rules.
+  Evidence    (6 events in total, first lines shown):
+    | 198.51.100.88 - - [09/Dec/2026:15:55:00 +0000] "GET /../../../../etc/passwd HTTP/1.1" 400 682 "-" "Mozilla/5.0 (compatible; Nikto/2.5.0)"
+    | 198.51.100.88 - - [09/Dec/2026:15:55:20 +0000] "GET /download?file=../../windows/win.ini HTTP/1.1" 200 670 "-" "Mozilla/5.0 (compatible; Nikto/2.5.0)"
+    | 198.51.100.88 - - [09/Dec/2026:15:56:00 +0000] "GET /search?q=%3Cscript%3Ealert(1)%3C/script%3E HTTP/1.1" 200 1378 "-" "Mozilla/5.0 (compatible; Nikto/2.5.0)"
+    | 198.51.100.88 - - [09/Dec/2026:15:56:20 +0000] "GET /search?q=cmd.exe HTTP/1.1" 400 897 "-" "Mozilla/5.0 (compatible; Nikto/2.5.0)"
+    | 198.51.100.88 - - [09/Dec/2026:15:56:40 +0000] "GET /admin/exec?cmd=cmd.exe%20/c%20dir HTTP/1.1" 200 1693 "-" "Mozilla/5.0 (compatible; Nikto/2.5.0)"
+  Recommended actions:
+    [Immediate] Block the source IP and check which pages the scanner reached.
+    [Short term] Block the user agents of known scanning tools at the web server.
+    [Long term] Add bot filtering and rate limiting at the edge.
+
+  ALR-20261210-001  Critical  audit_log_cleared
+  Time        : 2026-12-10 02:15:30 to 2026-12-10 02:15:30
+  Source IP   : 10.0.0.5
+  User        : Administrator
+  Description : The Windows security audit log was cleared on 2026-12-10 at 02:15. This is a common way to hide an attack.
+  Severity    : base Critical, already at the top level. Modifiers seen: the targeted account was a privileged one (Administrator); the activity happened outside working hours.
+  Evidence    (1 events in total, first lines shown):
+    | 2026-12-10 02:15:30,1102,WIN-DC01,Administrator,10.0.0.5,2,The audit log was cleared.
+  Recommended actions:
+    [Immediate] Treat this as a high priority incident and preserve all remaining evidence.
+    [Immediate] Find out who had the right to clear the log and ask them why.
+    [Short term] Send logs to a separate central server so local erasing does not remove them.
+    [Short term] Review the changes made on the machine around that time.
+    [Long term] Restrict the right to manage the security log to a small group of people.
+
+  ALR-20261210-002  High  privilege_change
+  Time        : 2026-12-10 11:20:40 to 2026-12-10 11:23:40
+  Source IP   : 192.168.1.23
+  User        : santosh
+  Description : Privilege change involving santosh: /usr/sbin/useradd backup_svc; new user backup_svc; /usr/sbin/visudo
+  Severity    : base High, no modifier applied.
+  Evidence    (3 events in total, first lines shown):
+    | Dec 10 11:20:40 srv-app01 sudo[31601]:    santosh : TTY=pts/0 ; PWD=/home/santosh ; USER=root ; COMMAND=/usr/sbin/useradd backup_svc
+    | Dec 10 11:21:00 srv-app01 sshd[31601]: useradd[5521]: new user: name=backup_svc, UID=1004, GID=1004, home=/home/backup_svc, shell=/bin/bash
+    | Dec 10 11:23:40 srv-app01 sudo[31602]:    santosh : TTY=pts/0 ; PWD=/home/santosh ; USER=root ; COMMAND=/usr/sbin/visudo
+  Recommended actions:
+    [Immediate] Confirm the change was approved by the owner of the system.
+    [Immediate] If it was not approved, remove the new account or group membership at once.
+    [Short term] Review /etc/sudoers and the local admin groups every week.
+    [Short term] Apply least privilege: give each person only the rights the job needs.
+    [Long term] Log every privilege change to a central server and link it to a change ticket.
+
+8. RECOMMENDED DEFENSIVE ACTIONS
+------------------------------------------------------------------------
+  Immediate
+    [ ] Block the source IP at the firewall.
+    [ ] Check if any login from this IP succeeded. If it did, treat the account as compromised.
+    [ ] Rate limit or block the source IP at the web server or web application firewall.
+    [ ] Block the source IP and check whether the account logged on.
+    [ ] If a logon succeeded, reset the account password at once.
+    [ ] Treat the account as compromised and reset its password now.
+    [ ] End the active sessions of that user.
+    [ ] Review every command run after the login, including sudo commands.
+    [ ] Block the source IP and lock the targeted accounts for a short time.
+    [ ] If a login succeeded, treat the account as compromised and reset the password.
+    [ ] Block the source IP and check whether any of the requests worked.
+    [ ] Treat this as a high priority incident and preserve all remaining evidence.
+    [ ] Find out who had the right to clear the log and ask them why.
+    [ ] Block the source IP and check which pages the scanner reached.
+    [ ] Confirm the change was approved by the owner of the system.
+    [ ] If it was not approved, remove the new account or group membership at once.
+    [ ] Confirm the account names that were tried really do not exist.
+    [ ] Call the user and ask whether the login was theirs.
+    [ ] If it was not the user, reset the password and end the session.
+    [ ] Block the source IP and watch for a successful login for any of the tried accounts.
+    [ ] Reset the password of any account that logged in from this IP.
+    [ ] Read the web server and application error logs to find the cause.
+
+  Short term
+    [ ] Install and configure fail2ban to ban repeated SSH failures automatically.
+    [ ] Turn off password login and allow SSH keys only.
+    [ ] Disable direct root login (PermitRootLogin no) and limit SSH to known IP ranges.
+    [ ] Remove exposed admin, backup and config paths from the web root.
+    [ ] Search the server for files that should not be public, such as .env, .git and backups.
+    [ ] Turn on the account lockout policy and strong password rules.
+    [ ] Disable or rename the built-in Administrator account.
+    [ ] Look for new accounts, changed SSH keys, changed sudoers and new cron jobs.
+    [ ] Check the other systems that this account can reach.
+    [ ] Add rate limiting, a CAPTCHA and account lockout to the login page.
+    [ ] Validate and sanitize all input on the server side, never in the browser only.
+    [ ] Use parameterized queries instead of building SQL strings.
+    [ ] Keep the web framework and its plugins patched.
+    [ ] Send logs to a separate central server so local erasing does not remove them.
+    [ ] Review the changes made on the machine around that time.
+    [ ] Block the user agents of known scanning tools at the web server.
+    [ ] Review /etc/sudoers and the local admin groups every week.
+    [ ] Apply least privilege: give each person only the rights the job needs.
+    [ ] Turn off password login for accounts that are not needed from outside.
+    [ ] Limit out-of-hours logins for sensitive accounts, or require a VPN.
+    [ ] Enforce a strong password policy with a lockout after repeated failures.
+    [ ] Remove or rename default account names such as admin, test and oracle.
+    [ ] Fix the input that breaks the page and add input validation.
+
+  Long term
+    [ ] Add multi-factor authentication to remote access.
+    [ ] Put the site behind a web application firewall and watch 404 spikes.
+    [ ] Add multi-factor authentication for remote desktop and network logons.
+    [ ] Add multi-factor authentication and send session logs to a central server.
+    [ ] Add multi-factor authentication to the web login.
+    [ ] Add a web application firewall and a code review checklist for input handling.
+    [ ] Restrict the right to manage the security log to a small group of people.
+    [ ] Add bot filtering and rate limiting at the edge.
+    [ ] Log every privilege change to a central server and link it to a change ticket.
+    [ ] Reach SSH only through a VPN or an allow-list of addresses.
+    [ ] Watch for unusual login times automatically, as this tool does.
+    [ ] Add multi-factor authentication for all remote logins.
+    [ ] Add error-rate monitoring so a spike alerts you by itself.
+
+9. LIMITATIONS AND NOTES
+------------------------------------------------------------------------
+  Unparsed lines                 : 0
+  Duplicate alerts merged        : 1
+  Trusted IPs ignored            : none
+  Unreadable files               : none
+  This tool reads files only. It never connects to the network and never blocks anything.
+  Detections are rule based, so an alert can be a false positive.
+  Check the evidence lines before you act on an alert.
+
